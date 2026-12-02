@@ -17,9 +17,13 @@ try { CX.sel = JSON.parse(localStorage.getItem('cardex.sel')||'{}'); } catch(e){
 CX.setSel = (id,i) => { CX.sel[id]=i; try { localStorage.setItem('cardex.sel',JSON.stringify(CX.sel)); } catch(e){} };
 CX.cfgLabel = g => g.label || CX.find('engines',[].concat(g.engine)[0]?.id??[].concat(g.engine)[0])?.name || 'Base';
 CX.allTags = c => [...new Set(CX.configs(c).flatMap((g,i)=>CX.view(c,i).tags||[]))];
-CX.view = (c, i=0) => { const L=CX.configs(c), g=L[i]||L[0], k=L[i]?i:0, {label,name,images,thumb,specs,engine,tags,...rest}=g;
-  return {...c, ...rest, key:c.id+'#'+k, idx:k, base:c.name, engine:engine??c.engine, tags:CX.mergeTags(c.tags,tags), specs:{...c.specs,...specs},
-    images:images||c.images, thumb:thumb||(images?undefined:c.thumb), name:name ?? (L.length>1 && !(c.configs&&k===0) ? c.name+' · '+CX.cfgLabel(g) : c.name)}; };  // config `name` wins; else "Car · Label"; the base keeps the car name
+// Config values that are empty ('' / null / missing) fall back to the default config, so a config only changes what it actually fills in.
+CX.clean = o => Object.fromEntries(Object.entries(o||{}).filter(([,v]) => v!=null && !(typeof v==='string' && !v.trim())));
+CX.view = (c, i=0) => { const L=CX.configs(c), g=L[i]||L[0], k=L[i]?i:0, {label,name,images,thumb,specs,engine,tags,...rest}=g, noEng=engine==null||engine===''||(Array.isArray(engine)&&!engine.length);
+  return {...c, ...CX.clean(rest), key:c.id+'#'+k, idx:k, label:CX.cfgLabel(g), base:c.name, engine:noEng?c.engine:engine, tags:CX.mergeTags(c.tags,tags), specs:{...c.specs,...CX.clean(specs)},
+    images:(images&&images.length)?images:c.images, thumb:thumb||((images&&images.length)?undefined:c.thumb),
+    name:String(name??'').trim() || (L.length>1 && !(c.configs&&k===0) ? c.name+' · '+CX.cfgLabel(g) : c.name)}; };  // config `name` wins; else "Car · Label"; the base keeps the car name
+
 CX.item = (type,key) => { if(type!=='cars') return CX.find(type,key); const [id,i]=key.split('#'); return CX.view(CX.find('cars',id), +i||0); };
 CX.carSpecs = [
  {label:'Year',get:c=>c.year,nodelta:true},
@@ -48,5 +52,5 @@ CX.cars = {
       ${CX.specGrid(CX.carSpecs,v,v.idx?CX.view(c,0):null)}
       ${U.length>1?`<div class="sub" style="margin-top:8px">Powertrain · ${U.some(u=>CX.isEV(u.e))?(U.every(u=>CX.isEV(u.e))?'Electric · ':'Hybrid · '):''}${U.reduce((s,u)=>s+u.n,0)} units</div>`:''}
       <div class="units">${U.map(u=>`<div class="eng-mini" data-act="eng" data-id="${u.e.id}"><img src="${CX.thumb(u.e)}"><div><b>${CX.isEV(u.e)?'⚡ ':''}${u.n>1?u.n+'× ':''}${CX.esc(u.e.name)}</b>${u.role?` <span class="sub">· ${CX.esc(u.role)}</span>`:''}<div class="sub">${CX.esc(u.e.short)}</div></div></div>`).join('')}</div>
-      <p><button data-act="cmp" data-type="cars" data-id="${v.key}">${CX.cmp.cars.includes(v.key)?'✓ Comparing':'+ Compare'+(L.length>1?' this config':'')}</button></p></div></div>`); }
+      <p><button data-act="cmp" data-type="cars" data-id="${v.key}">${CX.cmp.cars.includes(v.key)?'✓ Comparing':'+ Compare'+(L.length>1?' this config':'')}</button></p></div></div>`); CX.dl.update(v); }
 };

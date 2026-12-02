@@ -10,15 +10,15 @@ CX.data.engines.push(
     short:'First car, first engine',
     images:["models/roadsterCitrous/engine.png"],
     fuelType:'Gasoline',
-    desc:'A first vehicle with its first engine. Its turbo kicks on very early RPM.',
+    desc:'One of my very first engine to be made for the very first car, the engine is on a Boxter 6 as I have never made a proper engine before, and made it turbocharged which kicks on at the middleof the rev limit. I did tried to smoothen out to make it fast but also not lag.',
     specs:{disp:3.2,cyl:6,layout:'Boxter / Flat',asp:'Turbo',power:349,torque:394,redline:6250}},
 
     {id:'kvc',
     name:'AMAXX KVc',maker:'AMAXX',tags:['V8','Turbo'],
-    short:'American V8, slow inertia',
+    short:'American V8, but slow inertia',
     images:["models/kvcCitrous/engine.png"],
     fuelType:'Gasoline',
-    desc:'A V8 sounding american-style engine, but has the slowest inertia ever. An original design, not reference to or from a real engine.',
+    desc:'One of the engine I made that somehow sounds like an American V8, but with a slight misconception that I somehow also made one of the slowest inertia engine slowly revving to rpm limit in 10 seconds, not great for sports yet still does deliver a lot of horsepower and torque despite it being slow to rev. It is also an original engine as it was not meant to replicate any engine.',
     specs:{disp:4.0,cyl:8,layout:'V',asp:'Turbo',power:581,torque:635,redline:7000}},
     
     {id:'v12VLDi',

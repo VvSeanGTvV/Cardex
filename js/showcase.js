@@ -21,14 +21,14 @@ CX.show = {
     const L = CX.configs(c), v = CX.view(c, CX.sel[c.id]||0), base = v.idx ? CX.view(c,0) : null, on = CX.cmp.cars.includes(v.key);
     const pr = CX.carSpecs.find(d => d.label==='Price'), price = pr.get(v), eng = CX.units(v).map(u => (u.n>1?u.n+'× ':'')+u.e.name).join(' + ');
     const kpis = CX.carSpecs.filter(d => ['Power','Torque','Transmission','Top speed','Weight','Country'].includes(d.label));
-    const act = `<div class="spec kact"><button class="pri" data-act="car" data-id="${c.id}">Full technical sheet</button><button data-act="cmp" data-type="cars" data-id="${v.key}">${on?'✓ Comparing':'+ Compare'}</button></div>`;
+    const act = `<div class="spec kact"><button class="pri" data-act="car" data-id="${c.id}">Full technical sheet</button><button data-act="cmp" data-type="cars" data-id="${v.key}">${on?'✓ Comparing':'+ Compare'}</button><a class="btn" id="hdl" data-key="${v.key}" download hidden>⬇ Download zip</a><p class="hfulldesc">${v.desc}</p></div>`;
     const grid = CX.specGrid(kpis, v, base); 
     el.innerHTML = `<div class="hhead"><div><div class="hmeta"><img class="blogo" src="${CX.logo(v.brand)}" alt=""><span>${CX.esc(v.brand)}</span><span class="sep">|</span><span>${CX.esc(v.year)}</span>${eng?`<span class="sep">|</span><span>${CX.esc(eng)}</span>`:''}</div>
-        <h1>${CX.esc(v.name)}</h1>${CX.tags(v.tags)}</div>
+        <h1>${CX.esc(v.name)}</h1>${CX.tags(v.tags)}${(v.desc||v.short)?`<p class="hdesc">${CX.esc(v.short)}</p>`:''}</div>
       ${typeof price==='number'?`<div class="hprice"><small>Price</small><b>${CX.esc(CX.fmtVal(pr,price,v))}</b>${base&&base.specs.price!==v.specs.price?`<span class="sub">Base ${CX.esc(CX.fmtVal(pr,base.specs.price,v))}</span>`:''}</div>`:''}</div>
       ${L.length>1?`<div class="cfgs"><small class="sub">Config</small><div class="chips">${L.map((g,i)=>`<button class="chip ${i===v.idx?'on':''}" style="--c:var(--ac)" data-act="hcfg" data-car="${c.id}" data-id="${i}">${CX.esc(CX.cfgLabel(g))}</button>`).join('')}</div></div>`:''}
       <div class="frame">${CX.gallery(v,'hmain')}<div class="cap"><span>${CX.esc(v.name)} — ${CX.esc(v.short||'')}</span><span class="mono">${CX.esc(v.brand)} · ${CX.esc(v.year)}</span></div></div>
-      ${grid.slice(0,-6)+act+'</div>'}`; },
+      ${grid.slice(0,-6)+act+'</div>'}`; CX.dl.hero(v); },
   collection(list){ const box = document.getElementById('list-cars');
     document.getElementById('coll-title').textContent = CX.brand ? CX.brand + ' collection' : 'Full collection';
     document.getElementById('coll-desc').textContent = CX.brand ? (CX.brandInfo(CX.brand).desc || CX.brandMeta(CX.brand) || '') : 'Every car, grouped by brand. Pick a brand tab above to focus on one.';

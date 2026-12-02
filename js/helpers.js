@@ -13,7 +13,7 @@ CX.logo = brand => { const b = CX.data.brands[brand] || {};
 CX.tag = t => `<span class="tag" style="--c:${CX.data.tags[t]||'#8d939e'}">${CX.esc(t)}</span>`;
 CX.tags = list => `<div class="tags">${(list||[]).map(CX.tag).join('')}</div>`;
 CX.match = (item, q, extra=[]) => !q || [item.name, item.brand, item.maker, item.short, ...(item.tags||[]), ...extra].join(' ').toLowerCase().includes(q.toLowerCase());
-CX.modal = html => { document.getElementById('mbody').innerHTML = html; document.getElementById('modal').hidden = false; };
+CX.modal = html => { const d=document.getElementById('dl-btn'); if(d) d.hidden=true; CX.dl && CX.dl.token++; document.getElementById('mbody').innerHTML = html; document.getElementById('modal').hidden = false; };
 CX.close = () => document.getElementById('modal').hidden = true;
 CX.gallery = (item, id='gmain') => { const l = CX.imgs(item);
   return `<img class="main-img" id="${id}" src="${l[0]}"><div class="thumbs">${l.map((s,i)=>`<img src="${s}" class="${i?'':'on'}" data-act="gal" data-t="${id}" data-src="${s}">`).join('')}</div>`; };
