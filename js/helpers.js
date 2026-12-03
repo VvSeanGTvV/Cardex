@@ -13,7 +13,7 @@ CX.logo = brand => { const b = CX.data.brands[brand] || {};
 CX.tag = t => `<span class="tag" style="--c:${CX.data.tags[t]||'#8d939e'}">${CX.esc(t)}</span>`;
 CX.tags = list => `<div class="tags">${(list||[]).map(CX.tag).join('')}</div>`;
 CX.match = (item, q, extra=[]) => !q || [item.name, item.brand, item.maker, item.short, ...(item.tags||[]), ...extra].join(' ').toLowerCase().includes(q.toLowerCase());
-CX.modal = html => { const d=document.getElementById('dl-btn'); if(d) d.hidden=true; CX.dl && CX.dl.token++; document.getElementById('mbody').innerHTML = html; document.getElementById('modal').hidden = false; };
+CX.modal = html => { const d=document.getElementById('dl-btn'); if(d) d.hidden=true; CX.dl && CX.dl.token++; CX.modalCar = null; const mn=document.getElementById('m-nav'); if(mn) mn.hidden=true; document.getElementById('mbody').innerHTML = html; document.getElementById('modal').hidden = false; };
 CX.close = () => document.getElementById('modal').hidden = true;
 CX.gallery = (item, id='gmain') => { const l = CX.imgs(item);
   return `<img class="main-img" id="${id}" src="${l[0]}"><div class="thumbs">${l.map((s,i)=>`<img src="${s}" class="${i?'':'on'}" data-act="gal" data-t="${id}" data-src="${s}">`).join('')}</div>`; };
@@ -31,7 +31,7 @@ CX.fmtDelta = d => (d>0?'+':'−')+Math.abs(+d.toFixed(2)).toLocaleString();
 CX.specGrid = (defs, item, base) => `<div class="specs">${defs.map(d => { const v = d.get(item); if(v==null||v===''||(typeof v==='number'&&isNaN(v))) return '';
   let chg=''; if(base){ const b=d.get(base);
     if(typeof v==='number'&&typeof b==='number'&&!d.nodelta){ const x=v-b; if(x) chg=`<em class="dl ${!d.better?'neu':((x>0)===(d.better==='high')?'good':'bad')}">${CX.showDelta(d,x,item)}</em>`; }
-    else if(String(v)!==String(b??'')) chg=`<em class="dl neu">Base: ${CX.esc(b??'—')}</em>`; }
+    else if(String(v)!==String(b??'')&&isNaN(Number(b))) chg=`<em class="dl neu">Stock: ${CX.esc(b??'—')}</em>`; }
   const val=`<small>${d.label}</small><b>${CX.esc(CX.fmtVal(d,v,item))}${d.unit&&!(d.fmt&&typeof v==='number')?' <small style="display:inline">'+d.unit+'</small>':''}</b>${chg}`;
   const ico=d.icon?d.icon(item):'';
   if(!d.flag) return `<div class="spec${ico?' hasico':''}">${val}${ico?`<span class="ico">${ico}</span>`:''}</div>`;

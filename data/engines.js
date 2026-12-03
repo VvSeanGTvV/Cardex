@@ -51,7 +51,7 @@ CX.data.engines.push(
     images:["models/f1Citrous/engine.png"],
     fuelType:'Nitromethane',
     desc:'The first engine to break the 2000+ HP, it is twincharged (combined supercharger and turbocharger) and absolutely to the maxed it can squeeze. Yes it was not jbeam edit and in fact it drink fuel fast.',
-    specs:{disp:6.1,cyl:10,layout:'V',asp:'NA',power:2706,torque:2430,redline:8100}},
+    specs:{disp:6.1,cyl:10,layout:'V',asp:'Twincharger',power:2706,torque:2430,redline:8100}},
 
     {id:'v8DIMaxx',
     name:'AMAXX DIMaxx',maker:'AMAXX',tags:['V8','Turbo'],

@@ -176,3 +176,22 @@ a.btn:hover{background:var(--teal-solid);border-color:var(--teal-solid);color:#f
 .kact a.btn{flex:1 1 180px;padding:10px 14px;font-size:12px}
 .hdesc{margin:4px 0 0;max-width:640px;color:var(--sl);font-size:13.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .hfulldesc{margin:4px 0 0;color:var(--sl);font-size:13.5px;line-height:1.55;display:flex;-webkit-box-orient:vertical;overflow:wrap}
+
+/* previous / next car */
+.carnav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.navb{display:inline-flex;align-items:center;gap:12px;max-width:44%;min-width:0;background:var(--surface);padding:8px 14px;text-align:left}
+.navb.next{text-align:right;justify-content:flex-end}.navb .arr{font-size:18px;line-height:1;flex:none;color:var(--teal)}
+.navb .nt{display:flex;flex-direction:column;min-width:0}.navb small{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--sl)}
+.navb b{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.navb:hover{border-color:var(--ink)}.navb:hover .arr{color:var(--ink)}
+.mnav{display:flex;align-items:center;gap:8px;margin-right:6px}.mnav button{width:30px;height:28px;padding:0;font-size:14px;background:var(--surface)}
+@media(max-width:560px){.navb small{display:none}.navb{padding:8px 10px}}
+
+
+/* ‹ photo ›  : arrows flank the featured photo, centred on the image itself */
+.stage{position:relative;padding:0 58px;container-type:inline-size;margin-bottom:16px}.stage .frame{margin-bottom:0}
+.sidenav{position:absolute;top:min(21.875cqw,220px);transform:translateY(-50%);width:44px;height:44px;padding:0;display:flex;align-items:center;justify-content:center;background:var(--surface);z-index:2}
+.sidenav.prev{left:0}.sidenav.next{right:0}
+.sidenav svg{width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s}
+.sidenav:hover{background:var(--ink);border-color:var(--ink)}.sidenav:hover svg{stroke:var(--on-ink)}
+@media(max-width:760px){.stage{padding:0}.sidenav{background:var(--surface-a)}.sidenav.prev{left:10px}.sidenav.next{right:10px}}

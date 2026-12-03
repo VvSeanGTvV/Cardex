@@ -11,7 +11,7 @@ CX.mergeTags = (base=[],t) => !t ? base : t.some(x=>/^[+-]/.test(x)) ? [...base.
 // VARIANTS: a car is its base values, plus optional `configs:[{label, ...overrides}]` (Prototype, Remaster, Track…).
 // A config may override: name, images, thumb, engine, transmission, year, country, short, desc and any specs value. Anything left out is inherited from the base.
 // (Older `engines:[{label,engine,...}]` lists still work: the first entry is the default.)
-CX.configs = c => c.configs ? [{label:c.baseLabel||'Base'}, ...c.configs] : c.engines || [{}];
+CX.configs = c => c.configs ? [{label:c.baseLabel||'Stock'}, ...c.configs] : c.engines || [{}];
 CX.sel = {};   // chosen config per car (remembered across reloads)
 try { CX.sel = JSON.parse(localStorage.getItem('cardex.sel')||'{}'); } catch(e){}
 CX.setSel = (id,i) => { CX.sel[id]=i; try { localStorage.setItem('cardex.sel',JSON.stringify(CX.sel)); } catch(e){} };
@@ -52,5 +52,5 @@ CX.cars = {
       ${CX.specGrid(CX.carSpecs,v,v.idx?CX.view(c,0):null)}
       ${U.length>1?`<div class="sub" style="margin-top:8px">Powertrain · ${U.some(u=>CX.isEV(u.e))?(U.every(u=>CX.isEV(u.e))?'Electric · ':'Hybrid · '):''}${U.reduce((s,u)=>s+u.n,0)} units</div>`:''}
       <div class="units">${U.map(u=>`<div class="eng-mini" data-act="eng" data-id="${u.e.id}"><img src="${CX.thumb(u.e)}"><div><b>${CX.isEV(u.e)?'⚡ ':''}${u.n>1?u.n+'× ':''}${CX.esc(u.e.name)}</b>${u.role?` <span class="sub">· ${CX.esc(u.role)}</span>`:''}<div class="sub">${CX.esc(u.e.short)}</div></div></div>`).join('')}</div>
-      <p><button data-act="cmp" data-type="cars" data-id="${v.key}">${CX.cmp.cars.includes(v.key)?'✓ Comparing':'+ Compare'+(L.length>1?' this config':'')}</button></p></div></div>`); CX.dl.update(v); }
+      <p><button data-act="cmp" data-type="cars" data-id="${v.key}">${CX.cmp.cars.includes(v.key)?'✓ Comparing':'+ Compare'+(L.length>1?' this config':'')}</button></p></div></div>`); CX.dl.update(v); CX.nav.modalUI(id); }
 };
