@@ -56,3 +56,23 @@ CX.fuelIcon = f => { const k=CX.fuelKind(f); if(!k) return '';
     h2:`<circle cx="32" cy="20" r="15"/>`+tx(32,25,'H₂',14),
     ev:`<circle cx="32" cy="20" r="15"/><path d="M34 9l-8 13h6l-2 10 8-14h-6z" fill="currentColor" stroke="none"/>` }[k];
   return `<svg class="lay-svg" viewBox="0 0 64 40" ${st} role="img" aria-label="${k}">${b}</svg>`; };
+
+// ASPIRATION ICONS (engine Aspiration stat): NA = open intake, Turbo = turbine, Super = belt-driven blower, Twin = two turbines, Twincharger = turbine + blower.
+CX.aspKind = a => { const s=String(a??'').toLowerCase().trim(); if(!s) return null;
+  if(/twin.?charg|compound|turbo.*(super|blower)|(super|blower).*turbo/.test(s)) return 'tc';
+  if(/twin|bi.?turbo|quad|dual.?turbo|sequential|\b2x\b/.test(s)) return 'twin';
+  if(/turbo/.test(s)) return 'turbo';
+  if(/super|blower|roots|centrifugal|compressor/.test(s)) return 'super';
+  if(/^n\.?a\.?$|natural|atmo|aspirated|none/.test(s)) return 'na'; return null; };
+CX.aspIcon = a => { const k=CX.aspKind(a); if(!k) return '';
+  const st='fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
+  const rotor=(cx,cy,r,n=6)=>`<circle cx="${cx}" cy="${cy}" r="${r}"/>`+[...Array(n)].map((_,i)=>{ const t=i*2*Math.PI/n, f=(x,y)=>x.toFixed(1)+' '+y.toFixed(1);
+    return `<path d="M${f(cx+Math.cos(t)*r*.22,cy+Math.sin(t)*r*.22)}L${f(cx+Math.cos(t+.7)*r*.88,cy+Math.sin(t+.7)*r*.88)}"/>`; }).join('');
+  const out=(x,y)=>`<path d="M${x} ${y}h8M${x+5} ${y-4}l4 4-4 4"/>`;
+  const blower=(x,y,w,h,r)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/><circle cx="${x+w*.32}" cy="${y+h/2}" r="${r}"/><circle cx="${x+w*.68}" cy="${y+h/2}" r="${r}"/>`;
+  const b={ na:`<path d="M16 9h32l-9 10H25z"/><path d="M25 19v14h14V19M25 29h14M32 2v7M28.5 6l3.5 3.5L35.5 6"/>`,
+    turbo:rotor(25,20,13)+`<path d="M38 20h18M51 15l5 5-5 5"/>`,
+    super:`<circle cx="6" cy="20" r="3.5"/><path d="M9.5 20H14"/>`+blower(14,9,32,22,5)+out(46,20),
+    twin:rotor(15,20,10)+rotor(39,20,10)+`<path d="M25 20h4M49 20h10M54.5 16l4.5 4-4.5 4"/>`,
+    tc:rotor(14,20,10)+`<path d="M24 20h5"/>`+blower(29,11,24,18,3.6)+`<path d="M53 20h6M56.5 16.5l3 3.5-3 3.5"/>` }[k];
+  return `<svg class="lay-svg" viewBox="0 0 64 40" ${st} role="img" aria-label="${k}">${b}</svg>`; };

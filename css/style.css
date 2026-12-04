@@ -195,3 +195,5 @@ a.btn:hover{background:var(--teal-solid);border-color:var(--teal-solid);color:#f
 .sidenav svg{width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s}
 .sidenav:hover{background:var(--ink);border-color:var(--ink)}.sidenav:hover svg{stroke:var(--on-ink)}
 @media(max-width:760px){.stage{padding:0}.sidenav{background:var(--surface-a)}.sidenav.prev{left:10px}.sidenav.next{right:10px}}
+
+[hidden]{display:none!important}   /* a class's display:flex etc. must never beat the hidden attribute */
