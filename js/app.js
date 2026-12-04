@@ -1,7 +1,7 @@
 // App wiring: tabs, search, fullscreen, one delegated click handler.
 const $ = s => document.querySelector(s);
 ['cars','engines'].forEach(t => { const r = CX[t].render; CX[t].render = function(){ r.apply(this, arguments); $('#n-'+t).textContent = document.querySelectorAll('#list-'+t+' .card').length + ' of ' + (t==='cars' ? CX.show.pool().length : CX.data[t].length) + ' shown'; }; });
-CX.tab = n => { document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===n)); document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===n)); };
+CX.tab = n => { document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===n)); document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===n));  window.scrollTo(0,0); };
 CX.refresh = () => { CX.show.render(); CX.cars.render(); CX.engines.render(); $('#cnt').textContent = CX.cmp.cars.length + CX.cmp.engines.length; $('#compare').innerHTML = CX.compare.render();
   document.querySelectorAll('#mbody [data-act=cmp]').forEach(b => b.textContent = CX.cmp[b.dataset.type].includes(b.dataset.id) ? '✓ Comparing' : '+ Compare'); };
 const acts = {
@@ -22,7 +22,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('change', e => { if(e.target.id==='diffonly'){ CX.compare.diffOnly=e.target.checked; $('#compare').innerHTML=CX.compare.render(); } });
 document.addEventListener('keydown', e => e.key==='Escape' && CX.close());
-$('#tabs').addEventListener('click', e => e.target.dataset.tab && CX.tab(e.target.dataset.tab));
+$('#tabs').addEventListener('click', e => { const t = e.target.closest('[data-tab]'); if(t) CX.tab(t.dataset.tab); });
 $('#q-cars').addEventListener('input', CX.cars.render); $('#q-engines').addEventListener('input', CX.engines.render);
 $('#fs').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
 CX.refresh();

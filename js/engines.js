@@ -1,11 +1,12 @@
 // Engine module. Specs are grouped into collapsible sections (add a spec or a group here).
 // Specs are filtered by kind: kind:'ice' = combustion only, kind:'ev' = electric motor only, no kind = both.
 CX.engSpecs = [
- {label:'Fuel Type',get:e=>e.fuelType,group:'Build',kind:'ice',icon:e=>CX.fuelIcon(e.fuelType)},
  {label:'Displacement',unit:'L',get:e=>e.specs.disp,group:'Build',kind:'ice'},
+ {label:'Fuel Type',get:e=>e.fuelType,group:'Fuel',kind:'ice',icon:e=>CX.fuelIcon(e.fuelType)},
+ {label:'Fuel Delivery',get:e=>e.fuelDelivery,group:'Fuel',kind:'ice'},
  {label:'Cylinders',get:e=>e.specs.cyl,group:'Build',kind:'ice'},
  {label:'Layout',get:e=>e.specs.layout,group:'Build',kind:'ice',icon:e=>CX.layoutIcon(e.specs.layout,e.specs.cyl,e.specs.vangle)},
- {label:'Aspiration',get:e=>e.specs.asp,group:'Build',kind:'ice'},
+ {label:'Aspiration',get:e=>e.specs.asp,group:'Build',kind:'ice',icon:e=>CX.aspIcon(e.specs.asp)},
  {label:'Type',get:e=>e.specs.motor||e.fuelType,group:'Motor',kind:'ev',icon:e=>CX.layoutIcon('Electric')},   // specs.motor e.g. 'Permanent magnet', 'Induction', 'Axial flux'
  {label:'Watts',get:e=>e.specs.watts,group:'Motor',kind:'ev',fmt:v=>CX.fmtWatts(v)},   // auto W / kW / MW
  {label:'Power',unit:'hp',get:e=>e.specs.power,group:'Output',better:'high'},
