@@ -10,6 +10,7 @@ CX.data.engines.push(
     short:'First car, first engine',
     images:["models/roadsterCitrous/engine.png"],
     fuelType:'Gasoline',
+    fuelDelivery:'Injection',
     desc:'One of my very first engine to be made for the very first car, the engine is on a Boxter 6 as I have never made a proper engine before, and made it turbocharged which kicks on at the middleof the rev limit. I did tried to smoothen out to make it fast but also not lag.',
     specs:{disp:3.2,cyl:6,layout:'Boxter / Flat',asp:'Turbo',power:349,torque:394,redline:6250}},
 
@@ -18,6 +19,7 @@ CX.data.engines.push(
     short:'American V8, but slow inertia',
     images:["models/kvcCitrous/engine.png"],
     fuelType:'Gasoline',
+    fuelDelivery:'Injection',
     desc:'One of the engine I made that somehow sounds like an American V8, but with a slight misconception that I somehow also made one of the slowest inertia engine slowly revving to rpm limit in 10 seconds, not great for sports yet still does deliver a lot of horsepower and torque despite it being slow to rev. It is also an original engine as it was not meant to replicate any engine.',
     specs:{disp:4.0,cyl:8,layout:'V',asp:'Turbo',power:581,torque:635,redline:7000}},
     
@@ -26,15 +28,17 @@ CX.data.engines.push(
     short:'Naturally Aspirated V12 Engine.',
     images:["models/velocitaCitrous/engine.png"],
     fuelType:'Gasoline',
-    desc:'The first V12 that is also naturally aspirated. An original design, not reference to or from a real engine.',
+    fuelDelivery:'Injection',
+    desc:'My very first V12 that is naturally aspirated, it is an original engine there is no other reference for it. It was also a fast inertia engine better than KVc Engine.',
     specs:{disp:5.2,cyl:12,layout:'V',asp:'NA',power:584,torque:572,redline:7250}},
 
     {id:'b6Cila',
     name:'AMAXX Cila',maker:'AMAXX',tags:['B6','NA'],
     short:'Boxter 6 Engine, similar to Porsche 911',
     images:["models/pallaCitrous/engine.png"],
-    desc:'A Boxter 6 engine similarly to Porsche 911 engine',
+    desc:'This was design to similar to Boxter 6 from Porsche 911 more specifically the one from 1973 to 1983. With a proper recreation of the cooler and intake design.',
     fuelType:'Gasoline',
+    fuelDelivery:'Injection',
     specs:{disp:3.2,cyl:6,layout:'Boxter / Flat',asp:'NA',power:225,torque:280,redline:7000}},
 
     {id:'v10Aspirate',
@@ -42,7 +46,8 @@ CX.data.engines.push(
     short:'Naturally Aspirated V10 Engine',
     images:["models/emiraCitrous/engine.png"],
     fuelType:'Gasoline',
-    desc:'The first V12 that is also naturally aspirated. An original design, not reference to or from a real engine.',
+    fuelDelivery:'Injection',
+    desc:'The V10 is a naturally aspirated engine for Emira, but it was never finished nor this engine design even got a final design. After the corrupted save file loss, it was never been seen again nor a recreation of it.',
     specs:{disp:5.2,cyl:10,layout:'V',asp:'NA',power:595,torque:551,redline:7250}},
 
     {id:'v10Rambus',
@@ -50,7 +55,8 @@ CX.data.engines.push(
     short:'One of a kind',
     images:["models/f1Citrous/engine.png"],
     fuelType:'Nitromethane',
-    desc:'The first engine to break the 2000+ HP, it is twincharged (combined supercharger and turbocharger) and absolutely to the maxed it can squeeze. Yes it was not jbeam edit and in fact it drink fuel fast.',
+    fuelDelivery:'Injection',
+    desc:'The first engine to break the 2000+ Horsepower, with a configuration insanely to the max to squeeze last bits of the engine and this is without a doubt no jbeam edit, and yes it also drinks alot of fuel which is not suitable for track usag. It was possible to create this engine by means of using Twincharger, a combination of Turbo and Supercharger. It is an original engine design as it was for pure fun and enjoyment of creating its limits.',
     specs:{disp:6.1,cyl:10,layout:'V',asp:'Twincharger',power:2706,torque:2430,redline:8100}},
 
     {id:'v8DIMaxx',
@@ -58,6 +64,7 @@ CX.data.engines.push(
     short:'Flathead',
     images:["models/curaCitrous/engine.png", "models/curaCitrous/engine2.png", "models/curaCitrous/engine3.png"],
     fuelType:'Gasoline',
+    fuelDelivery:'Injection',
     desc:'Another engine that was original, it is flat-plane V8 engine. Twin turbo made for racing at japan',
     specs:{disp:4.0,cyl:8,layout:'V',asp:'Turbo',power:700,torque:769,redline:7250}},
 
@@ -66,7 +73,8 @@ CX.data.engines.push(
     short:'Yes, diesel go vroom',
     images:["models/zeroMachi/engine.png"],
     fuelType:'Diesel',
-    desc:'It consumes diesel, and a first inline engine as most of my other engine were primarly a V shape or Boxter. Its carbureted rather than a fuel injection.',
+    fuelDelivery:'Carburetor',
+    desc:'The first engine to be a diesel variant, and also an Inline engine, as most of the other cars are a V or Boxter. It was design for power and economy at the same time, but looking at this again feels weird to have diesel for the fuel.',
     specs:{disp:2.5,cyl:4,layout:'Inline',asp:'Turbo',power:234,torque:317,redline:6000}},
 
     {id:'v12Laspire',
@@ -74,6 +82,7 @@ CX.data.engines.push(
     short:'Laspire Inspire Aspirate',
     images:["models/corsaCitrous/engine.png"],
     fuelType:'Gasoline',
+    fuelDelivery:'Carburetor',
     desc:'A engine inspired by Lamborghini Countach LP5000 S engine. Its a replacement to Aspirate engine.',
     specs:{disp:4.8,cyl:12,layout:'V',asp:'NA',power:584,torque:420,redline:7500}},
 
@@ -82,7 +91,8 @@ CX.data.engines.push(
     short:'McLaren 720S but its somehow heats up fast',
     images:["models/p1Citrous/engine.png"],
     fuelType:'Gasoline',
-    desc:'A engine similarly to McLaren 720S, yet the engine overheat faster than the cooling can make it.',
+    fuelDelivery:'Injection',
+    desc:'The engine that mostly reference to McLaren 720S but funny enough, the engine was not cooled properly, and overheats when revving while sitting still. It only cools properly when on the road with the RPM low.',
     specs:{disp:4.0,cyl:8,layout:'V',asp:'Turbo',power:719,torque:759,redline:8500}},
 
     {id:'v8M838GT',
@@ -90,7 +100,8 @@ CX.data.engines.push(
     short:'McLaren 720S but its somehow heats up a bit fast',
     images:["models/p1Citrous/engine.png"],
     fuelType:'Gasoline',
-    desc:'An improved version of M840T, able to not heat up too fast, but are made for racing.',
+    fuelDelivery:'Injection',
+    desc:'An improved version of M840T, that supposed to fix the cooling problem. It does cool properly but its not fast enough, as it still overheats, though it doesn\'t heats up fast when revving high while standing still.',
     specs:{disp:4.0,cyl:8,layout:'V',asp:'Turbo',power:897,torque:851,redline:8500}},
 
     {id:'v10GRAUT',
@@ -98,7 +109,8 @@ CX.data.engines.push(
     short:'LFA-sounding engine',
     images:["models/omniCitrous/engine.png"],
     fuelType:'Gasoline',
-    desc:'An engine that is no longer a heat problem. Sound loud and howls like LFA, probably because it uses the same audio file. It is actually the loudest engine I made.',
+    fuelDelivery:'Injection',
+    desc:'A proper engine that I made that no longer overheats! While at the same time also one of the loudest engine I ever made, as it literally is loud compared to other engines I made.',
     specs:{disp:4.8,cyl:10,layout:'V',asp:'NA',power:547,torque:479,redline:9500}},
 
     {id:'KA24DE',
@@ -106,7 +118,8 @@ CX.data.engines.push(
     short:'turbo config.',
     images:["models/silverVortox/engine.png"],
     fuelType:'Gasoline',
-    desc:'A proper inline 4 with somewhat a turbo kicking in somewhere in middle of the rpm.',
+    fuelDelivery:'Injection',
+    desc:'An engine that is for economic cars and also a turbocharged, it only kicks on the mid-rpm but is smoothen out for a smooth power output. It is not a suitable track engine.',
     specs:{disp:2.0,cyl:4,layout:'Inline',asp:'Turbo',power:202,torque:278,redline:7000}},
 
     {id:'KAMKII',
@@ -114,7 +127,8 @@ CX.data.engines.push(
     short:'a powerful variant of KA24DE.',
     images:["models/silverVortox/engine.png"],
     fuelType:'Gasoline',
-    desc:'A slightly more powerful KA24DE. Able to withstand its automatic gears.',
+    fuelDelivery:'Injection',
+    desc:'A slightly more powerful KA24DE, by adjusting the turbo for more power that is able to withstand its automatic gears, while not stalling the engine.',
     specs:{disp:2.0,cyl:4,layout:'Inline',asp:'Turbo',power:345,torque:490,redline:7000}},
 
     {id:'RB77DET',
@@ -122,7 +136,8 @@ CX.data.engines.push(
     short:'a inline 6 variant of KA24DE.',
     images:["models/silverVortox/engine.png"],
     fuelType:'Gasoline',
-    desc:'An engine that can rev fast, used for rally and such but somehow lower horsepower compared to other inline engine',
+    fuelDelivery:'Injection',
+    desc:'An engine swap for the KA24DE or KAMKII, yet it lacks power and torque when compared to other inlines, but has rpm limit slightly higher for more in top speed.',
     specs:{disp:2.5,cyl:6,layout:'Inline',asp:'Turbo',power:272,torque:360,redline:7900}},
 
     {id:'R26B',
@@ -130,7 +145,8 @@ CX.data.engines.push(
     short:'rotar',
     images:["models/silverVortox/track/engine.png"],
     fuelType:'Gasoline',
-    desc:'A cool looking 3-rotary that was not from automation. It was placed in the blender and was jbeam edit in.',
+    fuelDelivery:'Injection',
+    desc:'A 3-Rotary engine, that had to be jbeam and cutout in blender to be placed properly in the engine bay. It is by far a very usable engine for track but does rpm limit at slightly lower for fast torque for speed.',
     specs:{disp:2.0,cyl:3,layout:'Rotary',asp:'Turbo',power:688,torque:671,redline:6000}},
 
     {id:'i4G13RC',
@@ -138,7 +154,8 @@ CX.data.engines.push(
     short:'fuel efficiency',
     images:["models/zeroMachi/remaster/engine.png"],
     fuelType:'Gasoline',
-    desc:'Machi\'s engine that is naturally aspirated and only has single overhead cam. Made for fuel efficiency.',
+    fuelDelivery:'Injection',
+    desc:'Machi\'s engine that is made for fuel efficiency and also not a diesel engine, supposedly to replace the original. It is slightly worse, but it does have the same performance as the diesel variant and only has single overhead cam.',
     specs:{disp:2.6,cyl:4,layout:'Inline',asp:'NA',power:159,torque:251,redline:6500}},
 
     {id:'v10Huracán',
@@ -146,15 +163,17 @@ CX.data.engines.push(
     short:'Forgotten engine',
     images:["models/speedtailCitrous/engine.png"],
     fuelType:'Gasoline',
+    fuelDelivery:'Injection',
     desc:'A engine that was supposed to be a Huracan\'s engine and supposed to sound like one, but due to the car not developed anymore this was one that also didnt go through.',
     specs:{disp:5.2,cyl:8,layout:'V',asp:'NA',power:631,torque:600,redline:8500}},
 
     {id:'v12VX80A',
     name:'AMAXX VX80A',maker:'AMAXX',tags:['V12','NA'],
-    short:'A legend engine',
+    short:'Legend cat engine',
     images:["models/hevenCitrous/engine.png"],
     fuelType:'Gasoline',
-    desc:'The engine was V12 supposed to have same displacement as the Lexus LFA V10, but due to the car compacted design it was lowered a bit short of 0.4L, still packs a punch. Its one of the first engine to have its custom recording from Engine Simulator which is a sim created by AngeTheGreat.',
+    fuelDelivery:'Injection',
+    desc:'The engine was V12 supposed to have same displacement as the Lexus LFA V10, but due to the car compacted design it was lowered a bit short of 0.4L, still packs a punch. Its one of the first engine to have its custom recording from Engine Simulator which is a sim created by AngeTheGreat. The noise it makes sound like it is purring.',
     specs:{disp:4.4,cyl:12,layout:'V',asp:'NA',power:525,torque:431,redline:9500}},
 
     {id:'fdarkMatter',

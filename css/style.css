@@ -195,3 +195,57 @@ a.btn:hover{background:var(--teal-solid);border-color:var(--teal-solid);color:#f
 .sidenav svg{width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s}
 .sidenav:hover{background:var(--ink);border-color:var(--ink)}.sidenav:hover svg{stroke:var(--on-ink)}
 @media(max-width:760px){.stage{padding:0}.sidenav{background:var(--surface-a)}.sidenav.prev{left:10px}.sidenav.next{right:10px}}
+
+[hidden]{display:none!important}   /* a class's display:flex etc. must never beat the hidden attribute */
+
+/* ───────── desktop: tab icons are only for the mobile tab bar ───────── */
+.ni{display:none}
+body.modal-open{overflow:hidden}
+@media(hover:none){.card:hover{transform:none;box-shadow:none}}
+
+/* ───────── MOBILE MODE (≤720px): bottom tab bar, compact header, full-screen sheet ───────── */
+@media (max-width:720px){
+  :root{--bar:58px}
+  body{padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom))}
+  header{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}   /* a backdrop-filter would trap the fixed tab bar inside the header */
+  header .hin{height:auto;min-height:54px;padding:env(safe-area-inset-top) 16px 0}
+  .bsub,#fs{display:none}
+  #theme{font-size:0;min-width:0;width:40px;height:36px;padding:0;display:flex;align-items:center;justify-content:center}#theme::before{content:"";width:16px;height:16px;border:2px solid var(--ink);border-radius:50%;background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
+  .container{padding-left:16px;padding-right:16px}
+  nav{position:fixed;left:0;right:0;bottom:0;z-index:50;gap:0;align-self:auto;background:var(--hdr);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom)}
+  nav button{flex:1;height:var(--bar);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;border-top:2px solid transparent;border-bottom:0;font-size:11px;position:relative}
+  nav button.on{border-top-color:var(--teal);border-bottom-color:transparent}
+  .ni{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  nav b{position:absolute;top:6px;left:calc(50% + 7px);margin:0}
+
+  .show{padding:18px 0 30px}.coll{padding:30px 0 40px}.pad{padding-top:20px;padding-bottom:32px}
+  .tabrow{margin-bottom:18px;padding-bottom:12px}.tabrow .mono{display:none}
+  .btabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px;width:calc(100% + 32px)}.btabs::-webkit-scrollbar{display:none}.btab{flex:none}
+  .hhead{flex-direction:column;align-items:stretch;gap:10px}.hprice{text-align:left}.hhead h1{font-size:27px}
+  .phead h2{font-size:21px}.phead{margin-bottom:16px}
+
+  .stage{margin-bottom:12px}.frame .main-img{aspect-ratio:4/3}
+  .sidenav{top:min(37.5cqw,220px);width:40px;height:40px;background:var(--surface);box-shadow:0 2px 10px rgba(0,0,0,.3)}
+  .thumbs{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;max-height:none;scrollbar-width:none}.thumbs::-webkit-scrollbar{display:none}.thumbs img{width:64px;height:44px}
+  .spec{flex:1 1 calc(50% - 1px)}.spec.hasico{flex:1 1 100%;padding-right:84px}
+  .kact button,.kact a.btn{flex:1 1 100%}
+
+  .bar{position:relative}.bar input[type=search]{flex:1 1 100%;min-width:0}
+  .dd{position:static}.dd-panel{left:0;right:0;width:auto;max-height:50vh}
+  #n-cars{margin-left:0}.bhead p{margin-left:0;max-width:none}
+  .grid{grid-template-columns:minmax(0,1fr)}
+
+  /* technical sheet becomes a full-screen page */
+  #modal{padding:0;align-items:stretch;background:var(--bg);backdrop-filter:none}
+  .box{max-width:none;min-height:100%;border:0;border-radius:0;box-shadow:none;overflow:visible}
+  .mbar{position:sticky;top:0;z-index:5;padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top))}
+  .mbar .msub,.mbar .sep{display:none}.mbar .mb{margin-right:auto}.mnav{margin-right:0}
+  .mbar button,.mnav button{min-width:38px;height:36px}.mbar a.btn{height:36px}
+  #mbody{padding:16px 16px 28px;max-height:none;overflow:visible}
+  .head h2{font-size:21px}.det{gap:18px}
+
+  /* comparator */
+  .tbl{min-width:0;font-size:11.5px}.tbl th,.tbl td{padding:9px 10px}.tbl th:first-child,.tbl td.k{width:92px;min-width:92px;font-size:10px}
+  .cmp-head img{width:130px;max-width:100%}.sw label{margin-left:0;width:100%}
+  footer div{flex-direction:column;padding:16px}
+}
