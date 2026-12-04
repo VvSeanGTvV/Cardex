@@ -61,6 +61,13 @@ CX.data.cars.push(
   images:["models/emiraCitrous/front.png", "models/emiraCitrous/back.png"],
   engine:'v10Aspirate',
   transmission:'7-Speed Dual Clutch',
+  configs:[
+     {label:'2nd Generation', images:["models/emiraCitrous/v2/front.png", "models/emiraCitrous/v2/back.png"],
+      tags:['Concept', 'Sports', 'AWD',],
+      short:'Attempt to restore.',
+      desc:'This was the attempt to try restore it back, but due to lack of information of the original nor the design, it was decided to just never finish it despite being close to be export.',
+      specs:{top:211,weight:'???', price:'???'}}
+  ],
   desc:'During development this was one of the last car, before my cloud save got corrupted. It was sad but it never got to be finished and was replaced by Cura, which is a Japan based racing car meant for Japan circuit.',
   specs:{top:202.00,weight:1590,price:802220.00}},
 
@@ -178,6 +185,13 @@ CX.data.cars.push(
   images:["models/silverVortox/front.png", "models/silverVortox/back.png", "models/silverVortox/dash.png"],
   engine:'KA24DE',
   configs:[
+      {label:'Prototype', images:["models/silverVortox/prototype/front.png", "models/silverVortox/prototype/back.png"],
+      year:1995,tags:['JDM', 'AWD'],
+      short:'The original JDM',
+      desc:'This was a prototype for Silver. It is codename "Lassic" and was being developed with the Silver supposedly to make three generation of the car, except it was never finished entirely.',
+      transmission:'???',
+      specs:{price:'???'}},
+
       {label:'Facelift', images:["models/silverVortox/facelift/front.png", "models/silverVortox/facelift/front-close.png", "models/silverVortox/facelift/back.png"],
       year:2001,tags:['JDM', 'RWD'],
       short:'a modded fix',
@@ -200,13 +214,13 @@ CX.data.cars.push(
       desc:'A track version built upon from Nürburgring, but meant for speeed. The Livery design is Frieren! It is also one of the car that was prototyped for 3-Rotor Engine that is powerful to go up top. The tires are replaced with slightly more grip, a wing with more downforce, slight widebody, and a suspension that is stiff for track.',
       specs:{top:187.68,weight:1641, price:39060.00}},
 
-      {label:'Rally', images:["models/silverVortox/rally/front-side.png", "models/silverVortox/rally/thumb.png"],
+      {label:'Rally', images:["models/silverVortox/rally/front.png", "models/silverVortox/rally/front-side.png", "models/silverVortox/rally/back.png",  "models/silverVortox/rally/thumb.png"],
       year:2002,tags:['Rally', 'RWD'],
       engine:'RB77DET',
       transmission:'6-Speed Automatic',
       short:'Built for Rally',
       desc:'A rally version with a swapped engine for Inline 6, a slightly more gears to shift automatically. It has a very widebody kit design using the Opera GX Livery, and a wing diffuser style for rally. It uses the non-facelift variant for simplistic and a slight weight difference compared to Track configuration.',
-      specs:{top:162.40,weight:1470, price:25671.00}}
+      specs:{top:162.40,weight:1470, price:42671.00}}
   ],
   transmission:'5-Speed Manual',
   desc:'One of the first vehicle that barely uses mod during travel on the go, sadly forgot to update the Automation game so the car mostly relied on vanilla parts with working gauges. The car was referenced to Nissan Silvia from Japan.',
@@ -221,6 +235,15 @@ CX.data.cars.push(
   images:["models/speedtailCitrous/front.png", "models/speedtailCitrous/back.png"],
   engine:'v10Huracán',
   transmission:'7-Speed Dual Clutch',
+  configs:[
+      {label:'Prototype', images:["models/speedtailCitrous/prototype/front.png", "models/speedtailCitrous/prototype/back.png"],
+      year:1995,tags:['Concept'],
+      short:'The original Speedtail',
+      desc:'The concept design for Speedtail, wondering whether it should go for straight aero or a different one, nonetheless it is named "Presor" before the Speedtail. It has no engine nor a proper drivetrain finished.',
+      transmission:'???',
+      engine:'???',
+      specs:{top:'???',weight:'???',price:'???'}},
+  ],
   desc:'The one car that supposed to break the barrier of not using the same body-style, yet it was never finished. It was supposed to have its own custom digital gauge but was never been bothered to be made, when HEVEN came into development, the car basically became unfinished, leaving it with no future plans to be built upon.',
   specs:{top:195.51,weight:1676,price:1130530.00}},
 
@@ -232,6 +255,16 @@ CX.data.cars.push(
   short:'A one proper car',
   images:["models/hevenCitrous/front.png", "models/hevenCitrous/academy.png", "models/hevenCitrous/back.png", "models/hevenCitrous/interior.png", "models/hevenCitrous/interior-close.png", "models/hevenCitrous/hood-front.png", "models/hevenCitrous/hood-back.png", "models/hevenCitrous/dash.png", "models/hevenCitrous/dash-comfort.png", "models/hevenCitrous/dash-sport.png"],
   engine:['v12VX80A', 'fdarkMatter', 'rdarkMatter'],
+  configs:[
+     {label:'Prototype', images:["models/hevenCitrous/prototype/front.png"],
+      short:'The original design',
+      year:2025,tags:['Concept', 'AWD'],
+      country:'???',
+      engine:'???',
+      transmission:'???',
+      desc:'This was the original design for HEVEN, which the prototype name is HyrEVU. It uses the same body design, but this car wasn\'t fully finalized and has no engine nor has it exported to BeamNG.drive',
+      specs:{top:'???',weight:'???',price:'???'}}
+  ],
   transmission:'6-Speed Automated Sequential',
   desc:'A one proper car that takes almost a 2 weeks. Why 2 weeks, probably because it was finalized in automation and was custom made in blender for most of its stuff, and custom-jbeam as well. It combines most of my experience from all the other cars which includes all working hinges, a customized gauge based on LFA, a proper interior lights, and a hybrid system which came from fillman86\'s Ace, which has a simple fix for a stable high speed hybrid.',
   specs:{top:'???',weight:'???',price:1557240.00}},

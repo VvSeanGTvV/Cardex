@@ -25,7 +25,7 @@ CX.show = {
     const grid = CX.specGrid(kpis, v, base); 
     el.innerHTML = `<div class="hhead"><div><div class="hmeta"><img class="blogo" src="${CX.logo(v.brand)}" alt=""><span>${CX.esc(v.brand)}</span><span class="sep">|</span><span>${CX.esc(v.year)}</span>${v.country?`<span class="sep">|</span><span>${CX.esc(v.country)}</span>`:''}</div>
         <h1>${CX.esc(v.name)}</h1>${CX.tags(v.tags)}${(v.desc||v.short)?`<p class="hdesc">${CX.esc(v.short)}</p>`:''}</div>
-      ${typeof price==='number'?`<div class="hprice"><small>${CX.esc(v.year)} Catalog Price List</small><b>${CX.esc(CX.fmtVal(pr,price,v))}</b>${''}</div>`:''}</div>
+      ${typeof price==='number'?`<div class="hprice"><small>${CX.esc(v.year)} Catalog Price List</small><b>${CX.esc(CX.fmtVal(pr,price,v))}</b>${''}</div>`:`<div class="hprice"><small>Catalog Price List</small><b>Unknown</b></div>`}</div>
       
       <div class="stage">${CX.nav.arrows(c)}<div class="frame">${CX.gallery(v,'hmain')}<div class="cap"><span>${CX.esc(v.name)} — ${CX.esc(v.short||'')}</span><span class="mono">${CX.nav.pos(c)}${CX.esc(v.brand)} · ${CX.esc(v.year)}</span></div></div></div>
       ${L.length>1?`<div class="cfgs"><small class="sub">Config</small><div class="chips">${L.map((g,i)=>`<button class="chip ${i===v.idx?'on':''}" style="--c:var(--ac)" data-act="hcfg" data-car="${c.id}" data-id="${i}">${CX.esc(CX.cfgLabel(g))}</button>`).join('')}</div></div>`:''}
