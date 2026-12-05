@@ -256,7 +256,7 @@ CX.data.cars.push(
   images:["models/hevenCitrous/front.png", "models/hevenCitrous/academy.png", "models/hevenCitrous/back.png", "models/hevenCitrous/interior.png", "models/hevenCitrous/interior-close.png", "models/hevenCitrous/hood-front.png", "models/hevenCitrous/hood-back.png", "models/hevenCitrous/dash.png", "models/hevenCitrous/dash-comfort.png", "models/hevenCitrous/dash-sport.png"],
   engine:['v12VX80A', 'fdarkMatter', 'rdarkMatter'],
   configs:[
-     {label:'Prototype', images:["models/hevenCitrous/prototype/front.png"],
+      {label:'Prototype', images:["models/hevenCitrous/prototype/front.png"],
       short:'The original design',
       year:2025,tags:['Concept', 'AWD'],
       country:'???',
@@ -264,6 +264,13 @@ CX.data.cars.push(
       transmission:'???',
       desc:'This was the original design for HEVEN, which the prototype name is HyrEVU. It uses the same body design, but this car wasn\'t fully finalized and has no engine nor has it exported to BeamNG.drive',
       specs:{top:'???',weight:'???',price:'???'}}
+
+      {label:'Offroad Kit', images:["models/hevenCitrous/offroad/front.png", "models/hevenCitrous/offroad/back.png"],
+      short:'Scintilla\'s Offroad Kit',
+      year:2026,tags:['Offroad', 'AWD', 'Racing Development Xtreme (RDX)'],
+      country:'USA',
+      desc:'This is an Offroad edition, equipped with Rally coilover and mostly Scintilla\'s offroad kit.',
+      specs:{top:'???',weight:'???',price:1577240.00}}
   ],
   transmission:'6-Speed Automated Sequential',
   desc:'A one proper car that takes almost a 2 weeks. Why 2 weeks, probably because it was finalized in automation and was custom made in blender for most of its stuff, and custom-jbeam as well. It combines most of my experience from all the other cars which includes all working hinges, a customized gauge based on LFA, a proper interior lights, and a hybrid system which came from fillman86\'s Ace, which has a simple fix for a stable high speed hybrid.',
