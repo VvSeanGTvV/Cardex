@@ -263,7 +263,7 @@ CX.data.cars.push(
       engine:'???',
       transmission:'???',
       desc:'This was the original design for HEVEN, which the prototype name is HyrEVU. It uses the same body design, but this car wasn\'t fully finalized and has no engine nor has it exported to BeamNG.drive',
-      specs:{top:'???',weight:'???',price:'???'}}
+      specs:{top:'???',weight:'???',price:'???'}},
 
       {label:'Offroad Kit', images:["models/hevenCitrous/offroad/front.png", "models/hevenCitrous/offroad/back.png"],
       short:'Scintilla\'s Offroad Kit',
