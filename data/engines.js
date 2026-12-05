@@ -16,11 +16,11 @@ CX.data.engines.push(
 
     {id:'kvc',
     name:'AMAXX KVc',maker:'AMAXX',tags:['V8','Turbo'],
-    short:'American V8, but slow inertia',
+    short:'American V8, but long inertia',
     images:["models/kvcCitrous/engine.png"],
     fuelType:'Gasoline',
     fuelDelivery:'Injection',
-    desc:'One of the engine I made that somehow sounds like an American V8, but with a slight misconception that I somehow also made one of the slowest inertia engine slowly revving to rpm limit in 10 seconds, not great for sports yet still does deliver a lot of horsepower and torque despite it being slow to rev. It is also an original engine as it was not meant to replicate any engine.',
+    desc:'One of the engine I made that somehow sounds like an American V8, but with a slight misconception that I somehow also made the long inertia engine slowly revving to rpm limit in 1.5 seconds, not great for sports yet still does deliver a lot of horsepower and torque despite it being slow to rev. It is also an original engine as it was not meant to replicate any engine.',
     specs:{disp:4.0,cyl:8,layout:'V',asp:'Turbo',power:581,torque:635,redline:7000}},
     
     {id:'v12VLDi',
@@ -31,6 +31,24 @@ CX.data.engines.push(
     fuelDelivery:'Injection',
     desc:'My very first V12 that is naturally aspirated, it is an original engine there is no other reference for it. It was also a fast inertia engine better than KVc Engine.',
     specs:{disp:5.2,cyl:12,layout:'V',asp:'NA',power:584,torque:572,redline:7250}},
+
+    {id:'v8Kea',
+    name:'AMAXX Kea',maker:'AMAXX',tags:['V8','Twincharger'],
+    short:'Holy inertia',
+    images:["models/xiiCitrous/engine.png"],
+    desc:'The engine is made for somewhat efficiency, while delivering such high power. Though during development, it was not tested or tuned at all which resulted the engine having the longest inertia ever, only reaching redline after 2 seconds. Which is actually longer than KVc. The way it cools is insane though, after revving long time, let it rest and it cools fast. The sound at idle hums, literally, speaking of idle, the engine idles at somwhere near 2000 RPM.',
+    fuelType:'Methanol',
+    fuelDelivery:'Injection',
+    specs:{disp:'???',cyl:8,layout:'V',asp:'Twincharger',power:760,torque:898,redline:7000}},
+
+    {id:'v8Nicobar',
+    name:'BAX Nicobar',maker:'BAX',tags:['V8','Turbo'],
+    short:'Compounding that Air',
+    images:["models/leopardCitrous/engine.png"],
+    desc:'An engine that is similarly built like Kea, but has turbo configured for compound, which pushes greatly more air for more power. It does loses some torque but noetheless its similarly same but the horsepower is higher than Kea.',
+    fuelType:'Ethanol',
+    fuelDelivery:'Injection',
+    specs:{disp:'???',cyl:8,layout:'V',asp:'Compound Turbo',power:786,torque:893,redline:9500}},
 
     {id:'b6Cila',
     name:'AMAXX Cila',maker:'AMAXX',tags:['B6','NA'],

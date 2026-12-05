@@ -57,10 +57,13 @@ CX.fuelIcon = f => { const k=CX.fuelKind(f); if(!k) return '';
     ev:`<circle cx="32" cy="20" r="15"/><path d="M34 9l-8 13h6l-2 10 8-14h-6z" fill="currentColor" stroke="none"/>` }[k];
   return `<svg class="lay-svg" viewBox="0 0 64 40" ${st} role="img" aria-label="${k}">${b}</svg>`; };
 
-// ASPIRATION ICONS (engine Aspiration stat): NA = open intake, Turbo = turbine, Super = belt-driven blower, Twin = two turbines, Twincharger = turbine + blower.
+// ASPIRATION ICONS (engine Aspiration stat): NA = open intake, Turbo = turbine, Super = belt-driven blower, Twin = two turbines, Twincharger = turbine + blower,
+// Compound = small turbine feeding a big one in series, Sequential = small + big turbine on a manifold with a valve.
 CX.aspKind = a => { const s=String(a??'').toLowerCase().trim(); if(!s) return null;
-  if(/twin.?charg|compound|turbo.*(super|blower)|(super|blower).*turbo/.test(s)) return 'tc';
-  if(/twin|bi.?turbo|quad|dual.?turbo|sequential|\b2x\b/.test(s)) return 'twin';
+  if(/twin.?charg|turbo.*(super|blower)|(super|blower).*turbo/.test(s)) return 'tc';         // turbo + supercharger
+  if(/compound|two.?stage|2.?stage|series|staged/.test(s)) return 'comp';                    // small turbo feeds a big turbo, in series
+  if(/sequential|progressive/.test(s)) return 'seq';                                          // small turbo first, big turbo joins later
+  if(/twin|bi.?turbo|quad|dual.?turbo|parallel|\b2x\b/.test(s)) return 'twin';
   if(/turbo/.test(s)) return 'turbo';
   if(/super|blower|roots|centrifugal|compressor/.test(s)) return 'super';
   if(/^n\.?a\.?$|natural|atmo|aspirated|none/.test(s)) return 'na'; return null; };
@@ -74,5 +77,7 @@ CX.aspIcon = a => { const k=CX.aspKind(a); if(!k) return '';
     turbo:rotor(25,20,13)+`<path d="M38 20h18M51 15l5 5-5 5"/>`,
     super:`<circle cx="6" cy="20" r="3.5"/><path d="M9.5 20H14"/>`+blower(14,9,32,22,5)+out(46,20),
     twin:rotor(15,20,10)+rotor(39,20,10)+`<path d="M25 20h4M49 20h10M54.5 16l4.5 4-4.5 4"/>`,
+    comp:rotor(12,20,7,5)+`<path d="M19 20h7M23 16.5l3.5 3.5-3.5 3.5"/>`+rotor(41,20,12)+`<path d="M53 20h7M56.5 16.5l3.5 3.5-3.5 3.5"/>`,
+    seq:rotor(14,10,7,5)+rotor(16,29,9)+`<path d="M21 10h19M25 29h15M30 24l3.5 10M40 10v19M40 19.5h18M54 15.5l4 4-4 4"/>`,
     tc:rotor(14,20,10)+`<path d="M24 20h5"/>`+blower(29,11,24,18,3.6)+`<path d="M53 20h6M56.5 16.5l3 3.5-3 3.5"/>` }[k];
   return `<svg class="lay-svg" viewBox="0 0 64 40" ${st} role="img" aria-label="${k}">${b}</svg>`; };
