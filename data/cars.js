@@ -253,7 +253,7 @@ CX.data.cars.push(
   country:'USA',
   year:2026,tags:['Supercar', 'AWD', 'Racing Development Xtreme (RDX)'],
   short:'A one proper car',
-  images:["models/hevenCitrous/front.png", "models/hevenCitrous/academy.png", "models/hevenCitrous/back.png", "models/hevenCitrous/interior.png", "models/hevenCitrous/interior-close.png", "models/hevenCitrous/hood-front.png", "models/hevenCitrous/hood-back.png", "models/hevenCitrous/dash.png", "models/hevenCitrous/dash-comfort.png", "models/hevenCitrous/dash-sport.png"],
+  images:["models/hevenCitrous/front.png", "models/hevenCitrous/front-all-open.png", "models/hevenCitrous/academy.png", "models/hevenCitrous/back.png", "models/hevenCitrous/back-all-open.png", "models/hevenCitrous/interior.png", "models/hevenCitrous/interior-close.png", "models/hevenCitrous/hood-front.png", "models/hevenCitrous/hood-back.png", "models/hevenCitrous/dash.png", "models/hevenCitrous/dash-comfort.png", "models/hevenCitrous/dash-sport.png"],
   engine:['v12VX80A', 'fdarkMatter', 'rdarkMatter'],
   configs:[
       {label:'Prototype', images:["models/hevenCitrous/prototype/front.png"],
@@ -265,12 +265,12 @@ CX.data.cars.push(
       desc:'This was the original design for HEVEN, which the prototype name is HyrEVU. It uses the same body design, but this car wasn\'t fully finalized and has no engine nor has it exported to BeamNG.drive',
       specs:{top:'???',weight:'???',price:'???'}},
 
-      {label:'Offroad Kit', images:["models/hevenCitrous/offroad/front.png", "models/hevenCitrous/offroad/back.png"],
+      {label:'Offroad Kit', images:["models/hevenCitrous/offroad/front.png", "models/hevenCitrous/offroad/back.png", "models/hevenCitrous/offroad/wheel.png"],
       short:'Scintilla\'s Offroad Kit',
       year:2026,tags:['Offroad', 'AWD', 'Racing Development Xtreme (RDX)'],
       country:'USA',
-      desc:'This is an Offroad edition, equipped with Rally coilover and mostly Scintilla\'s offroad kit.',
-      specs:{top:'???',weight:'???',price:1577240.00}}
+      desc:'This is an Offroad Kit, equipped with Rally coilover and mostly Scintilla\'s offroad kit. The tire is an 18x10 tires by TIMS in BeamNG.drive, they are configured for low PSI and suspension has been risen higher for proper height, while having less stiff suspension settings.',
+      specs:{top:'???',weight:'???',price:1567733.00}}
   ],
   transmission:'6-Speed Automated Sequential',
   desc:'A one proper car that takes almost a 2 weeks. Why 2 weeks, probably because it was finalized in automation and was custom made in blender for most of its stuff, and custom-jbeam as well. It combines most of my experience from all the other cars which includes all working hinges, a customized gauge based on LFA, a proper interior lights, and a hybrid system which came from fillman86\'s Ace, which has a simple fix for a stable high speed hybrid.',
