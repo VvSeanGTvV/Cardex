@@ -27,7 +27,7 @@ CX.show = {
         <h1>${CX.esc(v.name)}</h1>${CX.tags(v.tags)}${(v.desc||v.short)?`<p class="hdesc">${CX.esc(v.short)}</p>`:''}</div>
       ${typeof price==='number'?`<div class="hprice"><small>${CX.esc(v.year)} Catalog Price List</small><b>${CX.esc(CX.fmtVal(pr,price,v))}</b>${''}</div>`:`<div class="hprice"><small>Catalog Price List</small><b>Unknown</b></div>`}</div>
       
-      ${CX.statusBanner(v)}<div class="stage">${CX.nav.arrows(c)}<div class="frame">${CX.gallery(v,'hmain')}<div class="cap"><span>${CX.esc(v.name)} — ${CX.esc(v.short||'')}</span><span class="mono">${CX.nav.pos(c)}${CX.esc(v.brand)} · ${CX.esc(v.year)}</span></div></div></div>
+      <div class="stage">${CX.nav.arrows(c)}<div class="frame">${CX.gallery(v,'hmain')}<div class="cap"><span>${CX.esc(v.name)} — ${CX.esc(v.short||'')}</span><span class="mono">${CX.nav.pos(c)}${CX.esc(v.brand)} · ${CX.esc(v.year)}</span></div></div></div>${CX.statusBanner(v)}
       ${L.length>1?`<div class="cfgs"><small class="sub">Config</small><div class="chips">${L.map((g,i)=>`<button class="chip ${i===v.idx?'on':''}" style="--c:var(--ac)" data-act="hcfg" data-car="${c.id}" data-id="${i}">${CX.esc(CX.cfgLabel(g))}</button>`).join('')}</div></div>`:''}
       ${grid.slice(0,-6)+act+'</div>'}`; CX.dl.hero(v); },
   collection(list){ const box = document.getElementById('list-cars');

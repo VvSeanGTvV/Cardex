@@ -39,7 +39,7 @@ CX.carSpecs = [
 ];
 CX.cars = {
   card(c){ const n=CX.configs(c).length, v=CX.view(c, CX.sel[c.id]||0), on=CX.cmp.cars.includes(v.key), cur=CX.show.heroCar()?.id===c.id;
-    return `<article class="card${cur?' cur':''}${CX.stat(v)?' wip':''}" data-act="pick" data-id="${c.id}"><div class="ph"><img class="th" src="${CX.thumb(v)}"><img class="lg" src="${CX.icon(v.brand)}">${CX.statusBadge(v)}${n>1?`<span class="cfgb">⚙ ${CX.esc(CX.cfgLabel(CX.configs(c)[v.idx]))}</span>`:''}</div>
+    return `<article class="card${cur?' cur':''}${CX.stat(v)?' wip':''}" data-act="pick" data-id="${c.id}"><div class="ph${v.logo?' hasml':''}"><img class="th" src="${CX.thumb(v)}"><img class="lg" src="${CX.icon(v.brand)}">${CX.statusBadge(v)}${CX.modelLogo(v)}${n>1?`<span class="cfgb">⚙ ${CX.esc(CX.cfgLabel(CX.configs(c)[v.idx]))}</span>`:''}</div>
     <div class="in"><h3>${CX.esc(v.name)}</h3><div class="sub">${CX.esc(v.brand)} · ${CX.esc(v.year)}${n>1?' · '+n+' configs':''}</div>${CX.tags(v.tags)}<p>${CX.esc(v.short)}</p>
     <div class="acts"><button data-act="cmp" data-type="cars" data-id="${v.key}">${on?'✓ Comparing':'+ Compare'}</button><button data-act="car" data-id="${c.id}">Technical sheet</button></div></div></article>`; },
   renderTags(){ CX.tagMenu('cars',[...new Set(CX.data.cars.flatMap(CX.allTags))]); },

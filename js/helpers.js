@@ -19,7 +19,7 @@ CX.match = (item, q, extra=[]) => !q || [item.name, item.brand, item.maker, item
 CX.modal = (html, title) => { const mt=document.getElementById('m-title'); if(mt) mt.textContent = title || 'Technical sheet'; const d=document.getElementById('dl-btn'); if(d) d.hidden=true; document.body.classList.add('modal-open'); CX.dl && CX.dl.token++; CX.modalCar = null; const mn=document.getElementById('m-nav'); if(mn) mn.hidden=true; document.getElementById('mbody').innerHTML = html; document.getElementById('modal').hidden = false; };
 CX.close = () => { document.getElementById('modal').hidden = true; document.body.classList.remove('modal-open'); };
 CX.gallery = (item, id='gmain') => { const l = CX.imgs(item);
-  return `<img class="main-img" id="${id}" src="${l[0]}"><div class="thumbs">${l.map((s,i)=>`<img src="${s}" class="${i?'':'on'}" data-act="gal" data-t="${id}" data-src="${s}">`).join('')}</div>`; };
+  return `<div class="gimg"><img class="main-img" id="${id}" src="${l[0]}">${CX.modelLogo(item)}</div><div class="thumbs">${l.map((s,i)=>`<img src="${s}" class="${i?'':'on'}" data-act="gal" data-t="${id}" data-src="${s}">`).join('')}</div>`; };
 // Flags: look up a country name in CX.data.countries (data/countries.js) → image URL, or null if unknown.
 CX.flagBase = 'https://flagcdn.com/w320/{c}.png';   // offline? download flags into a flags/ folder and use 'flags/{c}.svg'
 CX.flag = name => { const k=String(name??'').trim().toLowerCase(), m=CX.data.countries||{};
@@ -50,3 +50,7 @@ document.addEventListener('error', e => { const t = e.target;
 CX.flagPH = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16"><defs><pattern id="p" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#e6e9ee"/><rect width="3" height="6" fill="#d3d8e0"/></pattern></defs><rect width="24" height="16" fill="url(#p)"/><path d="M9 12.5V3.5M9 3.5h7l-1.6 2.2L16 7.9H9" fill="none" stroke="#8a93a3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>');
 CX.flagBadge = country => { const f = CX.flag(country), name = String(country ?? '').trim(), known = f && name && !/^\?+$/.test(name);
   return `<img class="flg" src="${known ? f : CX.flagPH}" alt="" title="${CX.esc(known ? name : 'Country unknown')}" onerror="this.onerror=null;this.src=CX.flagPH">`; };
+
+// MODEL LOGO: a car's own badge (e.g. a "Carrera GT" logo). Hidden unless the car (or a config) sets logo:'path/to/logo.png'.
+// Optional logoBg:'light' | 'dark' puts a soft panel behind it so a dark/white logo stays readable on any photo.
+CX.modelLogo = item => item && item.logo ? `<img class="mlogo${item.logoBg ? ' bg-'+item.logoBg : ''}" src="${CX.esc(item.logo)}" alt="${CX.esc(item.name||'')} logo" onerror="this.remove()">` : '';

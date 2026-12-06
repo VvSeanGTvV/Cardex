@@ -283,3 +283,14 @@ body.modal-open{overflow:hidden}
 
 .flg{width:24px;height:16px;object-fit:cover;border:1px solid var(--bd);border-radius:2px;vertical-align:-3px;margin-right:6px;background:#fff}
 .eng-mini img.flg,.bcars .eng-mini img.flg{width:24px;height:16px;border-radius:2px;border:1px solid var(--bd)}
+
+
+/* model logo (a car's own badge) in the bottom-right corner of its photo */
+.gimg{position:relative}.gimg .main-img{display:block}
+.mlogo{position:absolute;right:12px;bottom:12px;max-width:26%;max-height:72px;object-fit:contain;pointer-events:none;filter:drop-shadow(0 1px 4px rgba(0,0,0,.55));z-index:2}
+.mlogo.bg-light,.mlogo.bg-dark{padding:6px 10px;border-radius:4px;filter:none;box-sizing:content-box}
+.mlogo.bg-light{background:rgba(255,255,255,.88)}.mlogo.bg-dark{background:rgba(10,12,16,.82)}
+#mbody .gimg .mlogo{max-height:40px;right:10px;bottom:10px}
+.card .mlogo{right:10px;bottom:10px;max-height:30px;max-width:42%}.card.wip .mlogo{bottom:16px}
+.card .ph.hasml .lg{bottom:auto;top:10px}                       /* brand icon steps up to the top-right so the model logo owns the bottom-right */
+@media(max-width:720px){.gimg .mlogo{max-height:36px;max-width:30%;right:8px;bottom:8px}#mbody .gimg .mlogo{max-height:32px}}

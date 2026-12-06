@@ -127,6 +127,8 @@ CX.data.cars.push(
   year:2020,tags:['Kei','RWD'],
   short:'Japanese kei vehicle',
   images:["models/zeroMachi/front.png", "models/zeroMachi/front2.png", "models/zeroMachi/front3.png", "models/zeroMachi/back.png", "models/zeroMachi/back2.png"],
+  logo:'models/zeroMachi/logo.png',
+  logoBg:'dark',
   engine:'i4Dysel',
   configs:[
     {label:'Remaster', 
@@ -161,6 +163,8 @@ CX.data.cars.push(
   year:2025,tags:['Supercar', 'AWD'],
   short:'Lookin\' like McLaren',
   images:["models/p1Citrous/front.png", "models/p1Citrous/back.png", "models/p1Citrous/back-close.png", "models/p1Citrous/dash.png", "models/p1Citrous/dash-side.png", "models/p1Citrous/dash-buttons.png"],
+  logo:'models/p1Citrous/logo.png',
+  logoBg:'dark',
   engine:'v8M840T',
   configs:[
     {label:'Prototype', images:["models/p1Citrous/prototype/front.png", "models/p1Citrous/prototype/back.png"],
@@ -190,6 +194,8 @@ CX.data.cars.push(
   year:2025,tags:['Supercar', 'AWD'],
   short:'Custom Headlight',
   images:["models/omniCitrous/front.png", "models/omniCitrous/back.png", "models/omniCitrous/dash.png"],
+  logo:'models/omniCitrous/logo.png',
+  logoBg:'dark',
   engine:'v10GRAUT',
   configs:[
      {label:'Nürburgring Edition', images:["models/omniCitrous/nurburgring/front.png", "models/omniCitrous/nurburgring/back.png", "models/omniCitrous/nurburgring/dash.png"],
@@ -258,6 +264,8 @@ CX.data.cars.push(
   year:2025,tags:['Concept', 'AWD', 'Racing Development Xtreme (RDX)'],
   short:'breaking the trend',
   images:["models/speedtailCitrous/front.png", "models/speedtailCitrous/back.png", "models/speedtailCitrous/back-close.png", "models/speedtailCitrous/interior.png"],
+  logo:'models/speedtailCitrous/logo.png',
+  logoBg:'dark',
   engine:'v10Huracán',
   transmission:'7-Speed Dual Clutch',
   configs:[
@@ -281,6 +289,8 @@ CX.data.cars.push(
   year:2026,tags:['Supercar', 'AWD', 'Racing Development Xtreme (RDX)'],
   short:'A one proper car',
   images:["models/hevenCitrous/front.png", "models/hevenCitrous/front-all-open.png", "models/hevenCitrous/academy.png", "models/hevenCitrous/back.png", "models/hevenCitrous/back-all-open.png", "models/hevenCitrous/interior.png", "models/hevenCitrous/interior-close.png", "models/hevenCitrous/hood-front.png", "models/hevenCitrous/hood-back.png", "models/hevenCitrous/dash.png", "models/hevenCitrous/dash-comfort.png", "models/hevenCitrous/dash-sport.png"],
+  logo:'models/hevenCitrous/logo.png',
+  logoBg:'dark',
   engine:['v12VX80A', 'fdarkMatter', 'rdarkMatter'],
   configs:[
       {label:'Prototype', images:["models/hevenCitrous/prototype/front.png", "models/hevenCitrous/prototype/back.png"],
