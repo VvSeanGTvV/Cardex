@@ -10,7 +10,9 @@ const acts = {
   cmp:(id,el)=>CX.compare.toggle(el.dataset.type,id), tagf:(id,el)=>{ const S=CX.filters[el.dataset.type]; S.has(id)?S.delete(id):S.add(id); CX[el.dataset.type].render(); },
   tagclear:id=>{ CX.filters[id].clear(); CX[id].render(); },
   gal:(id,el)=>{ document.getElementById(el.dataset.t||'gmain').src=el.dataset.src; el.parentNode.querySelectorAll('img').forEach(i=>i.classList.toggle('on',i===el)); },
-  pick:id=>CX.show.pick(id), prev:id=>CX.nav.go(id,-1), next:id=>CX.nav.go(id,1), mprev:()=>CX.nav.modalGo(-1), mnext:()=>CX.nav.modalGo(1), brand:id=>CX.show.setBrand(id==='*'?null:id),
+  pick:id=>CX.show.pick(id), about:id=>CX.brands.open(id),
+  bcar:id=>{ const c=CX.find('cars',id); CX.close(); if(CX.brand && CX.brand!==(c.brand||'Other')){ CX.brand=c.brand||'Other'; CX.save('cardex.brand',CX.brand); } CX.show.pick(id); },
+  bcoll:id=>{ CX.close(); CX.show.setBrand(id); document.getElementById('collection').scrollIntoView({behavior:'smooth'}); }, prev:id=>CX.nav.go(id,-1), next:id=>CX.nav.go(id,1), mprev:()=>CX.nav.modalGo(-1), mnext:()=>CX.nav.modalGo(1), brand:id=>CX.show.setBrand(id==='*'?null:id),
   hcfg:(id,el)=>{ CX.setSel(el.dataset.car,+id); CX.show.render(); CX.cars.render(); },
   ctype:id=>{CX.compare.type=id;CX.refresh();}, cclear:()=>{CX.cmp[CX.compare.type]=[];CX.refresh();}
 };

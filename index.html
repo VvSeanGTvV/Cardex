@@ -27,7 +27,7 @@
       <div id="hero"></div>
     </div></div>
     <div class="band coll" id="collection"><div class="container">
-      <div class="phead"><div><span class="eyebrow">Collection</span><h2 id="coll-title">Full collection</h2></div><p class="note" id="coll-desc"></p></div>
+      <div class="phead"><div><span class="eyebrow">Collection</span><h2 id="coll-title">Full collection</h2></div><div class="cdesc"><p class="note" id="coll-desc"></p><button class="blink" id="coll-about" data-act="about" hidden>About →</button></div></div>
       <div class="bar"><input id="q-cars" type="search" placeholder="Search cars, brands, tags…"><details id="tagbar" class="dd"></details><span class="note" id="n-cars"></span></div>
       <div id="list-cars"></div>
     </div></div>
@@ -41,7 +41,7 @@
 </main>
 <footer><div><span>Cardex · edit <code>data/cars.js</code> and <code>data/engines.js</code> to add or change entries</span><span>Technical catalogue</span></div></footer>
 <div id="modal" hidden><div class="box">
-  <div class="mbar"><span class="mb">Cardex</span><span class="sep">|</span><span class="msub">Technical sheet</span><span class="mnav" id="m-nav" hidden><button data-act="mprev" aria-label="Previous car" title="Previous car (←)">←</button><span class="mono" id="m-pos"></span><button data-act="mnext" aria-label="Next car" title="Next car (→)">→</button></span><a class="btn" id="dl-btn" download hidden>⬇ Download zip</a><button class="x" data-act="close" aria-label="Close">✕</button></div>
+  <div class="mbar"><span class="mb">Cardex</span><span class="sep">|</span><span class="msub" id="m-title">Technical sheet</span><span class="mnav" id="m-nav" hidden><button data-act="mprev" aria-label="Previous car" title="Previous car (←)">←</button><span class="mono" id="m-pos"></span><button data-act="mnext" aria-label="Next car" title="Next car (→)">→</button></span><a class="btn" id="dl-btn" download hidden>⬇ Download zip</a><button class="x" data-act="close" aria-label="Close">✕</button></div>
   <div id="mbody"></div>
 </div></div>
 <!-- Load order matters: helpers → data → modules → app. Add your own data files here. -->
@@ -54,6 +54,8 @@
 <script src="data/cars.js"></script>
 <script src="js/cars.js"></script>
 <script src="js/showcase.js"></script>
+<script src="js/brands.js"></script>
+<script src="js/status.js"></script>
 <script src="js/downloads.js"></script>
 <script src="js/nav.js"></script>
 <script src="js/engines.js"></script>

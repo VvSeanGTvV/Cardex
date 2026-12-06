@@ -3,6 +3,7 @@
 // CONFIGS (variants): the values above are the BASE. Add configs:[ {label:'Prototype', images:[...], engine:'id', year:2023, transmission:'…', specs:{weight:1457}} ]
 // A config's `tags` replace the base tags; or add/remove with tags:['+Turbo','-RWD'].
 // HYBRID / MULTI-MOTOR: engine can be an array: engine:['v6id','motorF','motorF'] or [{id:'motor',role:'Rear axle',n:2}]. Power/torque = sum unless you set specs.power/torque.
+// BUILD STATUS: status:'wip' (also 'planned','testing','hold') marks a car as still being made; add progress / stages / note / eta for detail. See js/status.js.
 // Only list what differs. The detail view gets a config switcher; photos, engine and stats change, with +/- shown against the base.
 CX.data.cars.push(
 
@@ -272,6 +273,8 @@ CX.data.cars.push(
   specs:{top:195.51,weight:1676,price:1130530.00}},
 
   {id:'hevenCitrous',
+    status:'wip',   // under construction. Optional extras: progress:40, stages:[{label:'Body',done:true},{label:'Engine'}], note:'…', eta:'2027'  (see js/status.js)
+  stages:[{label:'Body',done:true}, {label:'Interior',done:true}, {label:'Engine',done:true}, {label:'Automation Tuning',done:true}, {label:'Exported',done:true}, {label:'Automation Handling',done:true}, {label:'Blender'}, {label:'Jbeam'}, {label:'Finalized'}],
   name:'HEVEN',
   brand:'Citrous',
   country:'USA',
@@ -299,4 +302,18 @@ CX.data.cars.push(
   transmission:'6-Speed Automated Sequential',
   desc:'A one proper car that takes almost a 2 weeks. Why 2 weeks, probably because it was finalized in automation and was custom made in blender for most of its stuff, and custom-jbeam as well. It combines most of my experience from all the other cars which includes all working hinges, a customized gauge based on LFA, a proper interior lights, and a hybrid system which came from fillman86\'s Ace, which has a simple fix for a stable high speed hybrid.',
   specs:{top:'???',weight:'???',price:1557240.00}},
+
+  {id:'jettoZuki',
+  status:'wip',   // under construction. Optional extras: progress:40, stages:[{label:'Body',done:true},{label:'Engine'}], note:'…', eta:'2027'  (see js/status.js)
+  stages:[{label:'Body',done:true}, {label:'Interior'}, {label:'Engine'}, {label:'Automation Tuning'}, {label:'Exported'}, {label:'Automation Handling'}, {label:'Blender'}, {label:'Jbeam'}, {label:'Finalized'}],
+  name:'Jetto',
+  brand:'Zuki',
+  country:'Japan',
+  year:1989,tags:['Supercar', 'AWD', 'JDM'],
+  short:'Welded two',
+  images:["models/jettoZuki/front.png", "models/jettoZuki/back.png"],
+  engine:'???',
+  transmission:'???',
+  desc:'currently in progress ... The car is based on Jiotto Caspita, but this supposedly prototypes the 6 Rotary Engine.',
+  specs:{top:'???',weight:'???',price:700000.00}},
 );
