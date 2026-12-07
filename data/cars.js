@@ -324,6 +324,6 @@ CX.data.cars.push(
   logoBg:'light',
   engine:'???',
   transmission:'???',
-  desc:'currently in progress ... The car is based on Jiotto Caspita, but this supposedly prototypes the 6 Rotary Engine.',
+  desc:'currently in progress ... The car is based on Jiotto Caspita, but this supposedly prototypes the twin 3 Rotary Engine. Its the early 1990s the economy crashed in Japan, dwindling down of exotic mid-engine supercars. This wouldn\'t make out production as two exist.',
   specs:{top:'???',weight:'???',price:700000.00}},
 );
