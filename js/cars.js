@@ -30,6 +30,7 @@ CX.item = (type,key) => { if(type!=='cars') return CX.find(type,key); const [id,
 CX.carSpecs = [
  {label:'Year',get:c=>c.year,nodelta:true},
  {label:'Country',get:c=>c.country,flag:true},
+ {label:'Units',get:c=>c.unitProduce,fmt:CX.fmtValue},
  {label:'Power',unit:'hp',get:c=>c.specs.power ?? CX.sum(c,'power'),better:'high'},   // linked to engine
  {label:'Torque',unit:'Nm',get:c=>c.specs.torque ?? CX.sum(c,'torque'),better:'high'}, // linked to engine
  {label:'Transmission',get:c=>c.transmission,icon:c=>CX.transIcon(c.transmission)},

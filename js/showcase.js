@@ -20,7 +20,7 @@ CX.show = {
     if(!c){ el.innerHTML = '<div class="empty">No cars yet. Add some in data/cars.js.</div>'; return; }
     const L = CX.configs(c), v = CX.view(c, CX.sel[c.id]||0), base = v.idx ? CX.view(c,0) : null, on = CX.cmp.cars.includes(v.key);
     const pr = CX.carSpecs.find(d => d.label==='Price'), price = pr.get(v), eng = CX.units(v).map(u => (u.n>1?u.n+'× ':'')+u.e.name).join(' + ');
-    const kpis = CX.carSpecs.filter(d => ['Power','Torque','Transmission','Top speed','Weight','Country'].includes(d.label));
+    const kpis = CX.carSpecs.filter(d => ['Power','Torque','Transmission','Top speed','Weight', 'Units', 'Country'].includes(d.label));
     const act = `<div class="spec kact"><button class="pri" data-act="car" data-id="${c.id}">Full Specification</button><button data-act="cmp" data-type="cars" data-id="${v.key}">${on?'✓ Comparing':'+ Compare'}</button><a class="btn" id="hdl" data-key="${v.key}" download hidden>⬇ Download zip</a></div><div class="spec kact"><p class="hfulldesc">Description: <br>${v.desc}</br></p></div>`;
     const grid = CX.specGrid(kpis, v, base); 
     el.innerHTML = `<div class="hhead"><div><div class="hmeta"><img class="blogo" src="${CX.icon(v.brand)}" alt=""><button class="blink" data-act="about" data-id="${CX.esc(v.brand)}" title="About ${CX.esc(v.brand)}">${CX.esc(v.brand)}</button><span class="sep">|</span><span>${CX.esc(v.year)}</span>${v.country?`<span class="sep">|</span><span>${CX.esc(v.country)}</span>`:''}</div>

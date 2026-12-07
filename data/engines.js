@@ -53,7 +53,7 @@ CX.data.engines.push(
     {id:'b6Cila',
     name:'AMAXX Cila',maker:'AMAXX',tags:['B6','NA'],
     short:'Boxter 6 Engine, similar to Porsche 911',
-    images:["models/Citrous/leopard/engine.png"],
+    images:["models/Citrous/palla/engine.png"],
     desc:'This was design to similar to Boxter 6 from Porsche 911 more specifically the one from 1973 to 1983. With a proper recreation of the cooler and intake design.',
     fuelType:'Gasoline',
     fuelDelivery:'Injection',

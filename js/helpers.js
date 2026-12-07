@@ -28,6 +28,7 @@ CX.flag = name => { const k=String(name??'').trim().toLowerCase(), m=CX.data.cou
 // Spec tiles. Empty values are skipped. When `base` is given (a non-default config), changed values show a +/- badge (numbers) or "Base: x" (text).
 CX.fmtWatts = w => { const a=Math.abs(w), f=(x,u)=>(+x.toFixed(2)).toLocaleString()+' '+u; return a>=1e6?f(w/1e6,'MW'):a>=1e3?f(w/1e3,'kW'):f(w,'W'); };   // auto W / kW / MW
 CX.fmtUSD = v => '$' + v.toLocaleString('en-US',{minimumFractionDigits:Number.isInteger(v)?0:2, maximumFractionDigits:2});   // 224084 → $224,084
+CX.fmtValue = v => v.toLocaleString('en-US'); 
 CX.fmtVal = (d,v,item) => (d.fmt && typeof v==='number') ? d.fmt(v,item) : v;
 CX.showDelta = (d,x,item) => d.fmtDelta ? d.fmtDelta(x,item) : d.fmt ? (x>0?'+':'−')+d.fmt(Math.abs(x),item) : CX.fmtDelta(x);
 CX.fmtDelta = d => (d>0?'+':'−')+Math.abs(+d.toFixed(2)).toLocaleString();

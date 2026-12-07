@@ -17,6 +17,7 @@ CX.data.cars.push(
   engine:'ksx',
   transmission:'7-Speed Sequential',
   desc:'My very first vehicle made in Automation, with some proper interior though I still haven\'t discovered how to make working gauges during that time. Though it is supposed to be sports but looking back at the engine, it doesn\'t really puts out much horsepower.',
+  unitProduce:300000,
   specs:{top:200.88,weight:1562,price:104783.00}},
   
   {id:'velocitaCitrous',
@@ -35,10 +36,12 @@ CX.data.cars.push(
       short:'Early design of the Velocita',
       transmission:'7-Speed Sequential',
       desc:'One of my very first sports car, and also the only body design that takes on many variations. It is a concept car for Velocita, named "RDXII" which is the original naming Racing Development Xtreme 2. During development, the car was basically a freeroam design with working gauges but the indicators was broken and can\'t be seen when exported to BeamNG.drive, funny enough its the only sports car that is somehow accidentally compatible for offroading due to suspension settings and thick tire.',
+      unitProduce:1,
       specs:{top:218.32,weight:1476,price:2240840.00}},
   ],
   transmission:'5-Speed Sequential',
   desc:'A finalized version of RDXII Concept Car, afterwards the car was finalized later on which was nicknamed "Velocità" which is meant for speed trying to replicate naming scheme from Lamborghini or any supercar referencing to something. Ironically the car that was made was never tested for steering stability and it sure does oversteer at high speed!',
+  unitProduce:550,
   specs:{top:218.32,weight:1379,price:1395000.00}},
 
   {id:'pallaCitrous',
@@ -51,6 +54,7 @@ CX.data.cars.push(
   engine:'b6Cila',
   transmission:'5-Speed Manual',
   desc:'This was a full reference to the good ol\' Porsche 911 in the 1973 - 1983 design, the engine is a Boxter like the Porsche with similar cooler design.',
+  unitProduce:1000000,
   specs:{top:131.76,weight:1065,price:18933.00}},
 
   {id:'xiiCitrous',
@@ -137,12 +141,12 @@ CX.data.cars.push(
       engine:'i4G13RC', 
       transmission:'4-Speed Automatic',
       desc:'This is a remastered of Machi Zero, which is the better version but also an almost 1 to 1 replica of the Zenless Zone Zero car in the Random Play Video Store at New Eridu. It was also been prototyped for a working digital gauge for the first time but it is a tad slow to update its information due to how it was made.',
-      specs:{top:119.23,weight:1582,price:29457.00}}
+      specs:{top:119.23,weight:1582,price:12945.00}}
       
   ],
   transmission:'5-Speed Manual',
   desc:'A first time to make a Kei cars for japan, and also for a consumer car, not sports, not track, just your everyday vehicle. The interior was never been finished but did got its own remaster after 0.40 update in BeamNG.drive which is also almost accurate to the car in Zenless Zone Zero.',
-  specs:{top:96.86,weight:1373,price:40704.00}},
+  specs:{top:96.86,weight:1373,price:14070.00}},
 
   {id:'corsaCitrous',
   name:'Corsa',
