@@ -17,7 +17,6 @@ CX.data.cars.push(
   engine:'ksx',
   transmission:'7-Speed Sequential',
   desc:'My very first vehicle made in Automation, with some proper interior though I still haven\'t discovered how to make working gauges during that time. Though it is supposed to be sports but looking back at the engine, it doesn\'t really puts out much horsepower.',
-  unitProduce:300000,
   specs:{top:200.88,weight:1562,price:104783.00}},
   
   {id:'velocitaCitrous',
@@ -36,12 +35,10 @@ CX.data.cars.push(
       short:'Early design of the Velocita',
       transmission:'7-Speed Sequential',
       desc:'One of my very first sports car, and also the only body design that takes on many variations. It is a concept car for Velocita, named "RDXII" which is the original naming Racing Development Xtreme 2. During development, the car was basically a freeroam design with working gauges but the indicators was broken and can\'t be seen when exported to BeamNG.drive, funny enough its the only sports car that is somehow accidentally compatible for offroading due to suspension settings and thick tire.',
-      unitProduce:1,
       specs:{top:218.32,weight:1476,price:2240840.00}},
   ],
   transmission:'5-Speed Sequential',
   desc:'A finalized version of RDXII Concept Car, afterwards the car was finalized later on which was nicknamed "Velocità" which is meant for speed trying to replicate naming scheme from Lamborghini or any supercar referencing to something. Ironically the car that was made was never tested for steering stability and it sure does oversteer at high speed!',
-  unitProduce:550,
   specs:{top:218.32,weight:1379,price:1395000.00}},
 
   {id:'pallaCitrous',
@@ -54,7 +51,6 @@ CX.data.cars.push(
   engine:'b6Cila',
   transmission:'5-Speed Manual',
   desc:'This was a full reference to the good ol\' Porsche 911 in the 1973 - 1983 design, the engine is a Boxter like the Porsche with similar cooler design.',
-  unitProduce:1000000,
   specs:{top:131.76,weight:1065,price:18933.00}},
 
   {id:'xiiCitrous',
@@ -130,14 +126,14 @@ CX.data.cars.push(
   country:'Japan',
   year:2020,tags:['Kei','RWD'],
   short:'Japanese kei vehicle',
-  images:["models/Machi/zero/front.png", "models/Machi/zero/front2.png", "models/Machi/zero/front3.png", "models/Machi/zero/back.png", "models/Machi/zero/back2.png"],
+  images:["models/Machi/zero/thumb.png", "models/Machi/zero/front.png", "models/Machi/zero/front2.png", "models/Machi/zero/front3.png", "models/Machi/zero/back.png", "models/Machi/zero/back2.png"],
   logo:'models/Machi/zero/logo.png',
   logoBg:'dark',
   engine:'i4Dysel',
   configs:[
     {label:'Remaster', 
       year:2024,tags:['Kei','FWD'],
-      images:["models/Machi/zero/remaster/front-wide.png", "models/Machi/zero/remaster/front-close.png", "models/Machi/zero/remaster/front-top.png", "models/Machi/zero/remaster/front.png", "models/Machi/zero/remaster/back.png", "models/Machi/zero/remaster/back2.png", "models/Machi/zero/remaster/back-close.png", "models/Machi/zero/remaster/dash.png"],
+      images:["models/Machi/zero/remaster/thumb.png", "models/Machi/zero/remaster/front-wide.png", "models/Machi/zero/remaster/front-close.png", "models/Machi/zero/remaster/front-top.png", "models/Machi/zero/remaster/front.png", "models/Machi/zero/remaster/back.png", "models/Machi/zero/remaster/back2.png", "models/Machi/zero/remaster/back-close.png", "models/Machi/zero/remaster/dash.png"],
       engine:'i4G13RC', 
       transmission:'4-Speed Automatic',
       desc:'This is a remastered of Machi Zero, which is the better version but also an almost 1 to 1 replica of the Zenless Zone Zero car in the Random Play Video Store at New Eridu. It was also been prototyped for a working digital gauge for the first time but it is a tad slow to update its information due to how it was made.',
@@ -158,6 +154,7 @@ CX.data.cars.push(
   engine:'v12Laspire',
   transmission:'7-Speed Sequential',
   desc:'One of my longest chassis ever made for an engine that is based on Lamborghini\'s Countach, it is big. It is also one of the car that is prototyped for a working back hood that can be open and a working active aero wing at certain speed.',
+
   specs:{top:168.89,weight:1446,price:641230.00}},
 
   {id:'p1Citrous',
@@ -223,6 +220,7 @@ CX.data.cars.push(
       short:'The original JDM',
       desc:'This was a prototype for Silver. It is codename "Lassic" and was being developed with the Silver supposedly to make three generation of the car, except it was never finished entirely.',
       transmission:'???',
+
       specs:{price:'???'}},
 
       {label:'Facelift', images:["models/Vortox/silver/facelift/front.png", "models/Vortox/silver/facelift/front-close.png", "models/Vortox/silver/facelift/back.png"],
@@ -272,7 +270,7 @@ CX.data.cars.push(
   transmission:'7-Speed Dual Clutch',
   configs:[
       {label:'Prototype', images:["models/Citrous/speedtail/prototype/front.png", "models/Citrous/speedtail/prototype/back.png"],
-      year:1995,tags:['Concept'],
+      year:2023,tags:['Concept'],
       short:'The original Speedtail',
       desc:'The concept design for Speedtail, wondering whether it should go for straight aero or a different one, nonetheless it is named "Presor" before the Speedtail. It has no engine nor a proper drivetrain finished.',
       transmission:'???',
@@ -330,4 +328,16 @@ CX.data.cars.push(
   transmission:'???',
   desc:'currently in progress ... The car is based on Jiotto Caspita, but this supposedly prototypes the twin 3 Rotary Engine. Its the early 1990s the economy crashed in Japan, dwindling down of exotic mid-engine supercars. This wouldn\'t make out production as two exist.',
   specs:{top:'???',weight:'???',price:700000.00}},
+
+  {id:'f1cCitrous',
+  name:'F1C',
+  brand:'Citrous',
+  country:'USA',
+  year:'2012',tags:['Concept', 'LMH', 'AWD'],
+  short:'An LMH before Hybrid',
+  images:["models/Citrous/f1c/front.png", "models/Citrous/f1c/back.png"],
+  engine:'???',
+  transmission:'6-Speed Sequential',
+  desc:'A LMH-style car that is a finished version of F1.',
+  specs:{top:216.54,weight:2411,price:2274550.00}},
 );
