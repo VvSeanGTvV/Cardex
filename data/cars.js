@@ -50,7 +50,7 @@ CX.data.cars.push(
   images:["models/Citrous/palla/front.png", "models/Citrous/palla/back.png", "models/Citrous/palla/dash.png"],
   engine:'b6Cila',
   transmission:'5-Speed Manual',
-  desc:'This was a full reference to the good ol\' Porsche 911 in the 1973 - 1983 design, the engine is a Boxter like the Porsche with similar cooler design.',
+  desc:'This was a full reference to the good ol\' Porsche 911 in the 1973 - 1983 design, the engine is a Boxter like the Porsche with similar cooler design. The car was made probably because to see, what would the Citrous be like in 1980s, but it\'ll be a reference point for other older vehicles.',
   specs:{top:131.76,weight:1065,price:18933.00}},
 
   {id:'xiiCitrous',
@@ -62,7 +62,7 @@ CX.data.cars.push(
   images:["models/Citrous/xii/front.png", "models/Citrous/xii/back.png"],
   engine:'v8Kea',
   transmission:'6-Speed Sequential',
-  desc:'A LMH-style car that was not finished. Made specifically for 24 Hours of Le Mans, it does handles turn but at lowspeed, its springs are not tuned correctly as the front are set too high for ride height.',
+  desc:'A LMH-style car that was not finished. Made specifically for 24 Hours of Le Mans, it does handles turn but at lowspeed, its springs are not tuned correctly as the front are set too high for ride height. Its weight is absurdly heavy, and not much tuned and no jbeam edits.',
   specs:{top:213.40,weight:1613,price:2024450.00}},
 
   {id:'leopardCitrous',
@@ -70,11 +70,11 @@ CX.data.cars.push(
   brand:'Citrous',
   country:'???',
   year:'???',tags:['Concept', 'LMH', 'AWD'],
-  short:'LMH thing',
+  short:'Goofy lookin\' LMH',
   images:["models/Citrous/leopard/front.png", "models/Citrous/leopard/back.png"],
   engine:'v8Nicobar',
   transmission:'CVT',
-  desc:'A LMH-style car that was not finished. Made to be better than XII, sadly the handling is worse than XII. It uses CVT which then the F1 does uses it again, but then again CVT was not the brightest idea for a LMH car.',
+  desc:'A LMH-style car that was not finished. Made to be better than XII, sadly the handling is worse than XII. It uses CVT which then the F1 does uses it again, but then again CVT was not the brightest idea for a LMH car. As well the design kinda not fits well within the Citrous or LMH design at all.',
   specs:{top:199.31,weight:1654,price:639670.00}},
 
   {id:'emiraCitrous',
@@ -82,15 +82,15 @@ CX.data.cars.push(
   brand:'Citrous',
   country:'USA',
   year:'???',tags:['Concept', 'Sports', 'AWD'],
-  short:'A prototype design using a different body style.',
+  short:'A prototype using a different body.',
   images:["models/Citrous/emira/front.png", "models/Citrous/emira/back.png"],
   engine:'v10Aspirate',
   transmission:'7-Speed Dual Clutch',
   configs:[
-     {label:'2nd Generation', images:["models/emiraCitrous/v2/front.png", "models/emiraCitrous/v2/back.png"],
+     {label:'2nd Generation', images:["models/Citrous/emira/v2/front.png", "models/Citrous/emira/v2/back.png"],
       tags:['Concept', 'Sports', 'AWD',],
       short:'Attempt to restore.',
-      desc:'This was the attempt to try restore it back, but due to lack of information of the original nor the design, it was decided to just never finish it despite being close to be export.',
+      desc:'This was the attempt to try restore it back, but due to lack of information of the original nor the design, it was decided to just never finish it despite being close to be export. It uses the exact same engine from the original.',
       specs:{top:211,weight:'???', price:'???'}}
   ],
   desc:'During development this was one of the last car, before my cloud save got corrupted. It was sad but it never got to be finished and was replaced by Cura, which is a Japan based racing car meant for Japan circuit.',
@@ -117,10 +117,12 @@ CX.data.cars.push(
   images:["models/Citrous/cura/front.png", "models/Citrous/cura/back.png", "models/Citrous/cura/dash.png"],
   engine:'v8DIMaxx',
   transmission:'7-Speed Dual Clutch',
-  desc:'One of the widest design I made for Japan racing car, but also similarly sized to F1 Citrous one of the concept LMH car. It has a good looking interior, and also is a right hand drive, to fit the japan\'s traffic. The face design did actually changed later on after the photo for the car showcase in Automation.',
+  desc:'One of the widest design I made for Japan racing car, but also similarly sized to F1 Citrous one of the concept LMH car. It has a good looking interior, and also is a right hand drive, to fit the japan\'s traffic. The face design did actually changed later on after the photo for the car showcase in Automation. The gauge cluster was the first to include a digital screen, but that one was used for gear indicators.',
   specs:{top:211.17,weight:1736,price:428760.00}},
   
   {id:'zeroMachi',
+    status:'wip',   // under construction. Optional extras: progress:40, stages:[{label:'Body',done:true},{label:'Engine'}], note:'…', eta:'2027'  (see js/status.js)
+  stages:[{label:'Body',done:true}, {label:'Interior',done:true}, {label:'Engine',done:true}, {label:'Automation Tuning',done:true}, {label:'Exported',done:true}, {label:'Automation Handling',done:true}, {label:'Blender'}, {label:'Jbeam'}, {label:'Finalized'}],
   name:'Zero',
   brand:'Machi',
   country:'Japan',
@@ -153,7 +155,7 @@ CX.data.cars.push(
   images:["models/Citrous/corsa/front.png", "models/Citrous/corsa/front-side.png", "models/Citrous/corsa/front-close.png", "models/Citrous/corsa/back.png", "models/Citrous/corsa/back-side.png", "models/Citrous/corsa/back-side2.png", "models/Citrous/corsa/dash.png", "models/Citrous/corsa/size.png", "models/Citrous/corsa/hood-open.png"],
   engine:'v12Laspire',
   transmission:'7-Speed Sequential',
-  desc:'One of my longest chassis ever made for an engine that is based on Lamborghini\'s Countach, it is big. It is also one of the car that is prototyped for a working back hood that can be open and a working active aero wing at certain speed.',
+  desc:'One of my longest chassis ever made for an engine that is based on Lamborghini\'s Countach, it is big, even longer than Lamborghini Countach itself. It is also one of the car that is prototyped for a working back hood that can be open and a working active aero wing at certain speed. Its gauge cluster has multiple indicators but this design would go unused until HEVEN, due to Automation export breaking the BeamNG.Drive indicators not working.',
 
   specs:{top:168.89,weight:1446,price:641230.00}},
 
@@ -185,7 +187,7 @@ CX.data.cars.push(
       specs:{top:207.36,weight:1628, price:864630.00}}
   ],
   transmission:'6-Speed Automatic',
-  desc:'The car was redesigned its face that now resembles a McLaren, and also was renamed to a codename "SP1" and was changed to be a Germany Supercar. It was design for track-street-legal-based car and was tested on Nürburgring during that time for stability.',
+  desc:'The car was redesigned its face that now resembles a McLaren, and also was renamed to a codename "SP1" and was changed to be a Germany Supercar. It was design for track-street-legal-based car and was tested on Nürburgring during that time for stability. The dashboard now uses racing digital screen rather than analog design, as well a working GPS screen. Though during the photoshoot it uses a different object that resulted the screen clipping to the dash.',
   specs:{top:201.32,weight:1557,price:681200.00}},
 
   {id:'omniCitrous',
@@ -200,10 +202,11 @@ CX.data.cars.push(
      {label:'Nürburgring Edition', images:["models/Citrous/omni/nurburgring/front.png", "models/Citrous/omni/nurburgring/back.png", "models/Citrous/omni/nurburgring/dash.png"],
       tags:['Track', 'AWD', 'Racing Development Xtreme (RDX)'],
       transmission:'6-Speed Sequential',
+      desc:'This was tuned for Nürburgring, with the livery design of My Dress Up Darling! It includes with a wing, and front diffuser, as well a bit more stiffer springs. It also comes with a fire extinguisher. Its paint design is black & white, and a tire pressure digital screen, for in case your tire is running low.',
       specs:{top:177.84,weight:1503, price:1061280.00}}
   ],
   transmission:'6-Speed Sequential',
-  desc:'The body design uses the same old body since from the very first prototype of RDXII, but its one of the shortest chassis design with a V10 that is similar to Lexus LFA engine.',
+  desc:'The body design uses the same old body since from the very first prototype of RDXII, but its one of the shortest chassis design with a V10 that is similar to Lexus LFA engine, it uses both a analog tachometer and speedometer, while also having digital screen in the gauge cluster. Its headlight is designed to be similar like Citrous Velocità, while the back is Citrous Corsa but embedded brake lights, along with a vents to it.',
   specs:{top:191.26,weight:1507,price:951740.00}},
 
   {id:'silverVortox',
@@ -250,7 +253,7 @@ CX.data.cars.push(
       engine:'RB77DET',
       transmission:'6-Speed Automatic',
       short:'Built for Rally',
-      desc:'A rally version with a swapped engine for Inline 6, a slightly more gears to shift automatically. It has a very widebody kit design using the Opera GX Livery, and a wing diffuser style for rally. It uses the non-facelift variant for simplistic and a slight weight difference compared to Track configuration.',
+      desc:'A rally version with a swapped engine for Inline 6, a slightly more gears to shift automatically. It has a very widebody kit design using the Opera GX Livery, and a wing diffuser style for rally. It uses the non-facelift variant for simplistic and a slight weight difference compared to Track configuration. Though then again it looks like it doesn\'t belong on a Rally, but could be used for Rally Asphalt.',
       specs:{top:162.40,weight:1470, price:42671.00}}
   ],
   transmission:'5-Speed Manual',
@@ -272,16 +275,16 @@ CX.data.cars.push(
       {label:'Prototype', images:["models/Citrous/speedtail/prototype/front.png", "models/Citrous/speedtail/prototype/back.png"],
       year:2023,tags:['Concept'],
       short:'The original Speedtail',
-      desc:'The concept design for Speedtail, wondering whether it should go for straight aero or a different one, nonetheless it is named "Presor" before the Speedtail. It has no engine nor a proper drivetrain finished.',
+      desc:'The concept design for Speedtail, wondering whether it should go for straight aero or a different one, nonetheless it is named "Presor" before the Speedtail. It has no engine nor a proper drivetrain finished. It would\'ve had a much more powerful engine compared to F1, but the design was never finalized and unknown whether it supposedly be a time attack or a drag.',
       transmission:'???',
       engine:'???',
       specs:{top:'???',weight:'???',price:'???'}},
   ],
-  desc:'The one car that supposed to break the barrier of not using the same body-style, yet it was never finished. It was supposed to have its own custom digital gauge but was never been bothered to be made, when HEVEN came into development, the car basically became unfinished, leaving it with no future plans to be built upon.',
+  desc:'The one car that supposed to break the barrier of not using the same body-style, yet it was never finished. It was supposed to have its own custom digital gauge (hence the grogtv for temporary texture) along with the racing digital screen and a GPS screen (hence the other grogtv for temporary texture) facing towards the driver. Which essentially was meant for somewhat track focused vehicle but in the end, the HEVEN development came around and technically killed this development.',
   specs:{top:195.51,weight:1676,price:1130530.00}},
 
   {id:'hevenCitrous',
-    status:'wip',   // under construction. Optional extras: progress:40, stages:[{label:'Body',done:true},{label:'Engine'}], note:'…', eta:'2027'  (see js/status.js)
+  status:'wip',   // under construction. Optional extras: progress:40, stages:[{label:'Body',done:true},{label:'Engine'}], note:'…', eta:'2027'  (see js/status.js)
   stages:[{label:'Body',done:true}, {label:'Interior',done:true}, {label:'Engine',done:true}, {label:'Automation Tuning',done:true}, {label:'Exported',done:true}, {label:'Automation Handling',done:true}, {label:'Blender'}, {label:'Jbeam'}, {label:'Finalized'}],
   name:'HEVEN',
   brand:'Citrous',
@@ -310,7 +313,7 @@ CX.data.cars.push(
       specs:{top:'???',weight:'???',price:1567733.00}}
   ],
   transmission:'6-Speed Automated Sequential',
-  desc:'A one proper car that takes almost a 2 weeks. Why 2 weeks, probably because it was finalized in automation and was custom made in blender for most of its stuff, and custom-jbeam as well. It combines most of my experience from all the other cars which includes all working hinges, a customized gauge based on LFA, a proper interior lights, and a hybrid system which came from fillman86\'s Ace, which has a simple fix for a stable high speed hybrid.',
+  desc:'A one proper car that takes almost a 2 weeks. Why 2 weeks, probably because it was finalized in automation and was custom made in blender for most of its stuff, and custom-jbeam as well. It combines most of my experience from all the other cars which includes all working hinges, a customized gauge based on LFA, a proper interior lights, and a hybrid system which came from fillman86\'s Ace, which has a simple fix added for a stable high speed hybrid.',
   specs:{top:'???',weight:'???',price:1557240.00}},
 
   {id:'jettoHayai',
@@ -330,16 +333,18 @@ CX.data.cars.push(
   specs:{top:'???',weight:'???',price:700000.00}},
 
   {id:'f1cCitrous',
+  status:'wip',   // under construction. Optional extras: progress:40, stages:[{label:'Body',done:true},{label:'Engine'}], note:'…', eta:'2027'  (see js/status.js)
+  stages:[{label:'Body',done:true}, {label:'Interior',done:true}, {label:'Engine',done:true}, {label:'Automation Tuning',done:true}, {label:'Exported',done:true}, {label:'Automation Handling',done:true}, {label:'Blender'}, {label:'Jbeam'}, {label:'Finalized'}],
   name:'F1C',
   brand:'Citrous',
   country:'USA',
-  year:'2012',tags:['Concept', 'LMH', 'AWD'],
+  year:'2012',tags:['LMH', 'AWD'],
   short:'An LMH before Hybrid',
   images:["models/Citrous/f1c/front.png", "models/Citrous/f1c/back.png"],
   logo:'models/Citrous/f1c/logo.png',
   logoBg:'dark',
   engine:'???',
   transmission:'6-Speed Sequential',
-  desc:'A LMH-style car that is a finished version of F1.',
+  desc:'A LMH-style car that is a finished version of F1. A more polished out vehicle made for 24 Hours of Le Mans, it is the last Citrous vehicle before the Hybrid if your base it on the year timeline. Its also a one-seat car, not made for driving around town.',
   specs:{top:216.54,weight:2411,price:2274550.00}},
 );

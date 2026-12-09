@@ -203,7 +203,7 @@ CX.data.engines.push(
     specs:{motor:'Permanent magnet',watts:415900,power:421,torque:705}},
 
     {id:'rdarkMatter',
-    name:'RamBUX Dark Matter (1K Torque)',maker:'RamBUX',tags:['Electric'],
+    name:'RamBUX Dark Matter (1K Edition)',maker:'RamBUX',tags:['Electric'],
     short:'A Powerful Electric Motor',
     images:["models/Citrous/heven/motor-rear.png"],
     fuelType:'Electric',

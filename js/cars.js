@@ -39,9 +39,9 @@ CX.carSpecs = [
 ];
 CX.cars = {
   card(c){ const n=CX.configs(c).length, v=CX.view(c, CX.sel[c.id]||0), on=CX.cmp.cars.includes(v.key), cur=CX.show.heroCar()?.id===c.id;
-    return `<article class="card${cur?' cur':''}${CX.stat(v)?' wip':''}" data-act="pick" data-id="${c.id}"><div class="ph${v.logo?' hasml':''}"><img class="th" src="${CX.thumb(v)}"><img class="lg" src="${CX.icon(v.brand)}">${CX.statusBadge(v)}${n>1?`<span class="cfgb">⚙ ${CX.esc(CX.cfgLabel(CX.configs(c)[v.idx]))}</span>`:''}</div>
+    return `<article class="card${cur?' cur':''}${CX.stat(v)?' wip':''}" data-act="pick" data-id="${c.id}"><div class="ph${v.logo?' hasml':''}"><img class="th" src="${CX.thumb(v)}"><img class="lg" src="${CX.icon(v.brand)}">${CX.statusBadge(v)}${CX.modelTinyLogo(v)}${n>1?`<span class="cfgb">⚙ ${CX.esc(CX.cfgLabel(CX.configs(c)[v.idx]))}</span>`:''}</div>
     <div class="in"><h3>${CX.esc(v.name)}</h3><div class="sub">${CX.esc(v.brand)} · ${CX.esc(v.year)}${n>1?' · '+n+' configs':''}</div>${CX.tags(v.tags)}<p>${CX.esc(v.short)}</p>
-    <div class="acts"><button data-act="cmp" data-type="cars" data-id="${v.key}">${on?'✓ Comparing':'+ Compare'}</button><button data-act="car" data-id="${c.id}">Technical sheet</button></div></div></article>`; },
+    <div class="acts"><button data-act="cmp" data-type="cars" data-id="${v.key}">${on?'✓ Comparing':'+ Compare'}</button><button data-act="car" data-id="${c.id}">Full Specification</button></div></div></article>`; },
   renderTags(){ CX.tagMenu('cars',[...new Set(CX.data.cars.flatMap(CX.allTags))]); },
   render(){ const q=document.getElementById('q-cars').value;
     const l=CX.data.cars.filter(c=>(!CX.brand||(c.brand||'Other')===CX.brand)&&CX.match(c,q,CX.configs(c).flatMap((g,i)=>CX.units(CX.view(c,i)).map(u=>u.e.name)))&&CX.hasTags('cars',CX.allTags(c)));
@@ -52,7 +52,7 @@ CX.cars = {
       ${CX.tags(v.tags)}${CX.statusBanner(v)}<p>${CX.esc(v.desc)}</p>
       ${L.length>1?`<div class="cfgs"><small class="sub">Config</small><div class="chips">${L.map((g,i)=>`<button class="chip ${i===v.idx?'on':''}" style="--c:var(--ac)" data-act="cfg" data-car="${id}" data-id="${i}">${CX.esc(CX.cfgLabel(g))}</button>`).join('')}</div></div>`:''}
       ${CX.specGrid(CX.carSpecs,v,v.idx?CX.view(c,0):null)}
-      ${U.length>1?`<div class="sub" style="margin-top:8px">Powertrain · ${U.some(u=>CX.isEV(u.e))?(U.every(u=>CX.isEV(u.e))?'Electric · ':'Hybrid · '):''}${U.reduce((s,u)=>s+u.n,0)} units</div>`:''}
+      ${U.length>1?`<div class="sub" style="margin-top:8px">Powertrain · ${U.some(u=>CX.isEV(u.e))?(U.every(u=>CX.isEV(u.e))?'Electric · ':'Hybrid · '):''}${U.reduce((s,u)=>s+u.n,0)} units</div>`:'<div class="sub" style="margin-top:8px">Powertrain · Combustion</div>'}
       <div class="units">${U.map(u=>`<div class="eng-mini" data-act="eng" data-id="${u.e.id}"><img src="${CX.thumb(u.e)}"><div><b>${CX.isEV(u.e)?'⚡ ':''}${u.n>1?u.n+'× ':''}${CX.esc(u.e.name)}</b>${u.role?` <span class="sub">· ${CX.esc(u.role)}</span>`:''}<div class="sub">${CX.esc(u.e.short)}</div></div></div>`).join('')}</div>
       <p><button data-act="cmp" data-type="cars" data-id="${v.key}">${CX.cmp.cars.includes(v.key)?'✓ Comparing':'+ Compare'+(L.length>1?' this config':'')}</button></p></div></div>`); CX.dl.update(v); CX.nav.modalUI(id); }
 };

@@ -287,10 +287,12 @@ body.modal-open{overflow:hidden}
 
 /* model logo (a car's own badge) in the bottom-right corner of its photo */
 .gimg{position:relative}.gimg .main-img{display:block}
-.mlogo{position:absolute;left:12px;bottom:12px;max-width:26%;max-height:26%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 1px 4px rgba(0,0,0,.75));z-index:2}
+.tlogo{padding:3px 5px;border-radius:4px;filter:none;box-sizing:content-box;position:absolute;right:12px;bottom:12px;max-width:20%;max-height:20%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 1px 4px rgba(0,0,0,.75));z-index:2}
+.mlogo{position:absolute;left:12px;bottom:12px;max-width:26%;max-height:26%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 10px 40px rgba(0,0,0,.75));z-index:2;}
 .mlogo.bg-light,.mlogo.bg-dark{padding:6px 10px;border-radius:4px;filter:none;box-sizing:content-box}
 .mlogo.bg-light{background:rgba(128,128,128,.58)}.mlogo.bg-dark{background:rgba(30,32,46,.72)}.mlogo.bg-transparent{background:rgba(10,12,16,.0)}
+.tlogo.bg-light{background:rgba(128,128,128,.58)}.tlogo.bg-dark{background:rgba(30,32,46,.72)}.tlogo.bg-transparent{background:rgba(10,12,16,.0)}
 #mbody .gimg .mlogo{max-height:40px;right:10px;bottom:10px}
-.card .mlogo{right:10px;bottom:10px;max-height:42%;max-width:42%}.card.wip .mlogo{bottom:16px}
+.card .mlogo{right:10px;bottom:10px;max-height:42%;max-width:42%;}.card.wip .mlogo{bottom:16px;}
 .card .ph.hasml .lg{bottom:auto;top:10px}                       /* brand icon steps up to the top-right so the model logo owns the bottom-right */
 @media(max-width:720px){.gimg .mlogo{max-height:30%;max-width:30%;right:8px;bottom:8px}#mbody .gimg .mlogo{max-height:30%}}

@@ -55,3 +55,4 @@ CX.flagBadge = country => { const f = CX.flag(country), name = String(country ??
 // MODEL LOGO: a car's own badge (e.g. a "Carrera GT" logo). Hidden unless the car (or a config) sets logo:'path/to/logo.png'.
 // Optional logoBg:'light' | 'dark' puts a soft panel behind it so a dark/white logo stays readable on any photo.
 CX.modelLogo = item => item && item.logo ? `<img class="mlogo${item.logoBg ? ' bg-'+item.logoBg : ''}" src="${CX.esc(item.logo)}" alt="${CX.esc(item.name||'')} logo" onerror="this.remove()">` : '';
+CX.modelTinyLogo = item => item && item.logo ? `<<img class="tlogo${item.logoBg ? ' bg-'+item.logoBg : ''}" src="${CX.esc(item.logo)}" alt="${CX.esc(item.name||'')} logo" onerror="this.remove()">` : '';
