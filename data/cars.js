@@ -336,6 +336,8 @@ CX.data.cars.push(
   year:'2012',tags:['Concept', 'LMH', 'AWD'],
   short:'An LMH before Hybrid',
   images:["models/Citrous/f1c/front.png", "models/Citrous/f1c/back.png"],
+  logo:'models/Citrous/f1c/logo.png',
+  logoBg:'dark',
   engine:'???',
   transmission:'6-Speed Sequential',
   desc:'A LMH-style car that is a finished version of F1.',
