@@ -9,7 +9,7 @@ Object.assign(CX.data.brands, {
   Hayai:{color:'#7a1f2b', founded:'1969', country:'Japan', short:'A JDM supercars', long:'It\'s name came from...'}, 
   Machi:{color:'#5b6770', founded:'1993', country:'Japan', short:'JDM Kei Vehicles', long:'Machi was actually a japanese term for "town" which fits the name for making Kei Vehicles and is the second company in Automation. In hindsight, I wanted a japanese name company, as Citrous is more of supercars or very fast/sweet cars.'}, 
   Vortox:{color:'#1d4f91', founded:'1980', country:'Japan', short:'A JDM Cars', long:'Vortox its name came from a game called "Vortex" which is a competing to roblox. It is also used for JDM but not for Kei vehicles.'}, 
-  Citrous:{logo:'logos/citrous.png', color:'#2a7fd6', founded:'1973', country:'USA', short:'Year-Long Super', long:'Citrous name came from a combination of Nitrous as for fast and speed, and Citrus of orange or sweet design. It is one of the first quote-on-quote company in Automation, and was the only thing I thought of at that time when I first got the game.'}
+  Citrous:{logo:'logos/citrous.png', color:'#2a7fd6', founded:'1973', country:'USA', short:'Year-Long Super', long:'Citrous name came from a combination of Nitrous as for fast and speed, and Citrus of orange or sweet design. It is one of the first quote-on-quote company in Automation, and was the only thing I thought of at that time when I first got the game.\n\nThe corporation exists in Battle for the Hill! Joining around 12/10/2026, pretty cool to have it be simulated while also be a company in automation.', links:"https://battleforthehill.com/parties/1/corporations/1181"}
 });
 // TAGS: name → colour. Unlisted tags fall back to grey.
 Object.assign(CX.data.tags, {

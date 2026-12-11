@@ -10,8 +10,8 @@ CX.brands = {
     const wip = cars.filter(c => CX.stat(c)).length, paras = t.more ? t.long.split(/\n{2,}/).map(p => p.trim()).filter(Boolean) : [];
     const defs = [{label:'Founded',get:()=>i.founded},{label:'Country',get:()=>i.country,flag:true},{label:'Cars',get:()=>cars.length},{label:'Model years',get:()=>span},{label:'In progress',get:()=>wip||null}];
     CX.modal(`<div class="bprof">
-      <div class="bhero">${i.logo?`<div class="blogo-big"><img src="${CX.logo(name)}" alt="${CX.esc(name)} logo"></div>`:''}
-        <div class="bid"><img class="bicon ${i.logo?'':'big'}" src="${CX.icon(name)}" alt=""><div><h2>${CX.esc(name)}</h2><div class="sub">${CX.esc(CX.brandMeta(name))}</div></div></div></div>
+      <a ${i.links?`href="${i.links}"`:`class="disabled"`}><div class="bhero">${i.logo?`<div class="blogo-big"><img src="${CX.logo(name)}" alt="${CX.esc(name)} logo"></div>`:''}
+        <div class="bid"><img class="bicon ${i.logo?'':'big'}" src="${CX.icon(name)}" alt=""><div><h2>${CX.esc(name)}</h2></a><div class="sub">${CX.esc(CX.brandMeta(name))}</div></div></div></div>
       ${t.short?`<p class="blead">${CX.esc(t.short)}</p>`:''}${paras.map(p => `<p class="bpara">${CX.esc(p)}</p>`).join('')}
       ${CX.specGrid(defs, i)}
       <h3 class="bh">Cars by ${CX.esc(name)}</h3>
