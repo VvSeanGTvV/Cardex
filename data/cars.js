@@ -26,6 +26,8 @@ CX.data.cars.push(
   year:2017,tags:['Sports', 'AWD', 'Racing Development Xtreme (RDX)'],
   short:'The first sports style vehicle',
   images:["models/Citrous/velocita/front.png", "models/Citrous/velocita/back.png", "models/Citrous/velocita/dash.png"],
+  logo:'models/Citrous/velocita/logo.png',
+  logoBg:'dark',
   engine:'v12VLDi',
   configs:[
     {label:'Prototype', 
@@ -153,6 +155,8 @@ CX.data.cars.push(
   year:2024,tags:['Sports', 'AWD', 'Racing Development Xtreme (RDX)'],
   short:'Loooooong',
   images:["models/Citrous/corsa/front.png", "models/Citrous/corsa/front-side.png", "models/Citrous/corsa/front-close.png", "models/Citrous/corsa/back.png", "models/Citrous/corsa/back-side.png", "models/Citrous/corsa/back-side2.png", "models/Citrous/corsa/dash.png", "models/Citrous/corsa/size.png", "models/Citrous/corsa/hood-open.png"],
+  logo:'models/Citrous/corsa/logo.png',
+  logoBg:'dark',
   engine:'v12Laspire',
   transmission:'7-Speed Sequential',
   desc:'One of my longest chassis ever made for an engine that is based on Lamborghini\'s Countach, it is big, even longer than Lamborghini Countach itself. It is also one of the car that is prototyped for a working back hood that can be open and a working active aero wing at certain speed. Its gauge cluster has multiple indicators but this design would go unused until HEVEN, due to Automation export breaking the BeamNG.Drive indicators not working.',
@@ -197,6 +201,8 @@ CX.data.cars.push(
   year:2025,tags:['Supercar', 'AWD'],
   short:'Custom Headlight',
   images:["models/Citrous/omni/front.png", "models/Citrous/omni/back.png", "models/Citrous/omni/dash.png"],
+  logo:'models/Citrous/omni/logo.png',
+  logoBg:'dark',
   engine:'v10GRAUT',
   configs:[
      {label:'Nürburgring Edition', images:["models/Citrous/omni/nurburgring/front.png", "models/Citrous/omni/nurburgring/back.png", "models/Citrous/omni/nurburgring/dash.png"],
@@ -305,11 +311,11 @@ CX.data.cars.push(
       desc:'This was the original design for HEVEN, which the prototype name is HyrEVU. It uses the same body design, but this car wasn\'t fully finalized and has no engine nor has it exported to BeamNG.drive',
       specs:{top:'???',weight:'???',price:'???'}},
 
-      {label:'Offroad Kit', images:["models/Citrous/heven/offroad/front.png", "models/Citrous/heven/offroad/back.png", "models/Citrous/heven/offroad/wheel.png"],
+      {label:'Offroad Kit', images:["models/Citrous/heven/offroad/front.png", "models/Citrous/heven/offroad/back.png", "models/Citrous/heven/offroad/wheel.png", "models/Citrous/heven/offroad/interior.png", "models/Citrous/heven/offroad/interior-close.png"],
       short:'Scintilla\'s Offroad Kit',
       year:2026,tags:['Offroad', 'AWD', 'Racing Development Xtreme (RDX)'],
       country:'USA',
-      desc:'This is an Offroad Kit, equipped with Rally coilover and mostly Scintilla\'s offroad kit. The tire is an 18x10 tires by TIMS in BeamNG.drive, they are configured for low PSI and suspension has been risen higher for proper height, while having less stiff suspension settings.',
+      desc:'This is an Offroad Kit, equipped with Rally coilover and mostly Scintilla\'s offroad kit. The tire is an 18x10 tires by TIMS in BeamNG.drive, they are configured for low PSI and suspension has been risen higher for proper height, while having less stiff suspension settings. This is come equipped with a different digital screen, and a different steering wheel.',
       specs:{top:'???',weight:'???',price:1567733.00}}
   ],
   transmission:'6-Speed Automated Sequential',
