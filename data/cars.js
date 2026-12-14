@@ -353,4 +353,20 @@ CX.data.cars.push(
   transmission:'6-Speed Sequential',
   desc:'A LMH-style car that is a finished version of F1. A more polished out vehicle made for 24 Hours of Le Mans, it is the last Citrous vehicle before the Hybrid if your base it on the year timeline. Its also a one-seat car, not made for driving around town.',
   specs:{top:216.54,weight:2411,price:2274550.00}},
+
+  {id:'sirenaCitrous',
+  status:'wip',   // under construction. Optional extras: progress:40, stages:[{label:'Body',done:true},{label:'Engine'}], note:'…', eta:'2027'  (see js/status.js)
+  stages:[{label:'Body'}, {label:'Interior'}, {label:'Engine',done:true}, {label:'Automation Tuning'}, {label:'Exported',done:true}, {label:'Automation Handling'}, {label:'Blender'}, {label:'Jbeam'}, {label:'Finalized'}],
+  name:'Sirena',
+  brand:'Citrous',
+  country:'Italy',
+  year:1975,tags:['Sports', 'RWD'],
+  short:'A one classy 1975 car',
+  images:["models/Citrous/sirena/front.png", "models/Citrous/sirena/back.png"],
+  logo:'models/Citrous/sirena/logo.png',
+  logoBg:'dark',
+  engine:'',
+  transmission:'5-Speed Manual',
+  desc:'A car based on the Lamborghini Miura.',
+  specs:{top:'???',weight:'???',price:22022.00}},
 );
