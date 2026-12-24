@@ -214,8 +214,8 @@ CX.data.engines.push(
     name:'RamBUX SSBQT QuadTurbo',maker:'RamBUX',tags:['V12','Turbo'],
     short:'Quad on Quad',
     images:["models/Citrous/speedtail/mk2/engine.png"],
-    fuelType:'Ethanol',
+    fuelType:'Gasoline',
     fuelDelivery:'Injection',
-    desc:'A engine that is second-powerful compared to AMAXX RAMBUS, it uses E85, similar to 2023 Dodge Challenger SRT Demon 170. The engine utilize the Quad Turbo, similar to Bugatti EB110, but the engine specification is made for high horsepower high torque, do note that it overheats quickly when revving at standstill. The engine still chugs fuel insane, but are slightly efficient, just not efficient enough, as an 19 gallons would become 11 left when finishing a Nurburgring Lap.',
-    specs:{disp:5.9,cyl:12,layout:'V',asp:'Turbo',power:1448,torque:1425,redline:10000}},
+    desc:'A engine that is second-powerful compared to AMAXX RAMBUS, it was first uses E85 (Ethanol), similar to 2023 Dodge Challenger SRT Demon 170, though changed to a Gasoline afterwards. The engine utilize the Quad Turbo, similar to Bugatti EB110, but the engine specification is made for high horsepower high torque, do note that it overheats quickly when revving at standstill. The engine still chugs fuel insane, but are slightly efficient, just not efficient enough, as an 19 gallons would become 11 left when finishing a Nurburgring Lap.',
+    specs:{disp:5.9,cyl:12,layout:'V',asp:'Turbo',power:1308,torque:1180,redline:11000}},
 );
