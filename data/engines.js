@@ -208,5 +208,14 @@ CX.data.engines.push(
     images:["models/Citrous/heven/motor-rear.png"],
     fuelType:'Electric',
     desc:'The 1K edition is the powerful motor able to bring more torque for quick acceleration and has more horsepower, but does come at a cost of eating your energy quick during launch.',
-    specs:{motor:'Permanent magnet',watts:628090,power:768,torque:1218}}
+    specs:{motor:'Permanent magnet',watts:628090,power:768,torque:1218}},
+
+    {id:'v12SSBQT',
+    name:'RamBUX SSBQT QuadTurbo',maker:'RamBUX',tags:['V12','Turbo'],
+    short:'Quad on Quad',
+    images:["models/Citrous/speedtail/mk2/engine.png"],
+    fuelType:'Ethanol',
+    fuelDelivery:'Injection',
+    desc:'A engine that is second-powerful compared to AMAXX RAMBUS, it uses E85, similar to 2023 Dodge Challenger SRT Demon 170. The engine utilize the Quad Turbo, similar to Bugatti EB110, but the engine specification is made for high horsepower high torque, do note that it overheats quickly when revving at standstill. The engine still chugs fuel insane, but are slightly efficient, just not efficient enough, as an 19 gallons would become 11 left when finishing a Nurburgring Lap.',
+    specs:{disp:5.9,cyl:12,layout:'V',asp:'Turbo',power:1448,torque:1425,redline:10000}},
 );
